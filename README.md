@@ -6,6 +6,15 @@ Version rendue : tag **`v0.2-L2`**.
 
 **Équipe :** LASRI – OUALI – SIHADI · **Module :** IA générative multimodale – EMSI 2026
 
+### Versions rendues
+
+| Livrable | Tag | Lien |
+|---|---|---|
+| L1 – Cadrage, corpus et architecture | `v0.1-L1` | https://github.com/sihadi/maintidoc/tree/v0.1-L1 |
+| L2 – RAG multimodal (ingestion, recherche, contrôle d'accès) | `v0.2-L2` | https://github.com/sihadi/maintidoc/tree/v0.2-L2 |
+
+La branche `main` contient toujours la version la plus récente ; chaque livrable reste consultable par son tag.
+
 > Aide documentaire uniquement : MaintiDoc ne pilote aucun équipement et ne remplace ni les procédures de
 > sécurité ni un technicien habilité. Utilisateurs, historiques et documents `SYN_*` sont **fictifs**.
 
