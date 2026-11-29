@@ -1,0 +1,16 @@
+# Dépendances des benchmarks d'outils (environnement séparé, Python 3.13 testé) – hors requirements.txt.
+# pip install --extra-index-url https://download.pytorch.org/whl/cpu -r eval/benchmarks/requirements-bench.txt
+pymupdf==2.2
+pymupdf4llm==2.2
+llama-index-core==0.14.26
+llama-index-readers-file==0.8.0
+pypdf==6.21.4
+llama-cloud-services==0.6.94
+pytesseract==0.3.13
+easyocr==1.7.2
+rapidocr-onnxruntime
+rapidfuzz
+jiwer==4.0.0
+psutil
+pillow
+torch==2.15.0

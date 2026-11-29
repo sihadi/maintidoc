@@ -1,0 +1,19 @@
+# Utilisateurs FICTIFS de démonstration (§2 : utilisateurs et tickets fictifs).
+# Les mots de passe sont stockés sous forme PBKDF2 (sel + hash). Mot de passe de démo
+# pour tous les comptes : "demo" (à changer via `maintidoc hash-password`).
+users:
+  tech_vent:
+    display_name: Technicien ventilation (fictif)
+    role: technicien
+    groups: [techniciens_ventilation]
+    password: "pbkdf2$maintidoc-demo-salt$b89fb9f62e0f3905abb78cb8b7762118b9498e3b9bc65f249750bbfb68e1fbe8"
+  tech_monit:
+    display_name: Technicien monitoring (fictif)
+    role: technicien
+    groups: [techniciens_monitoring]
+    password: "pbkdf2$maintidoc-demo-salt$b89fb9f62e0f3905abb78cb8b7762118b9498e3b9bc65f249750bbfb68e1fbe8"
+  resp_maint:
+    display_name: Responsable maintenance (fictif)
+    role: responsable
+    groups: [responsables, techniciens_ventilation, techniciens_monitoring]
+    password: "pbkdf2$maintidoc-demo-salt$b89fb9f62e0f3905abb78cb8b7762118b9498e3b9bc65f249750bbfb68e1fbe8"

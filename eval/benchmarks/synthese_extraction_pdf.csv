@@ -1,0 +1,6 @@
+outil,version,phrases,listes,tableaux,figures,qualite_globale,duree_totale_s,memoire_max_mo,licence,description
+pymupdf_maintidoc,2.2,0.938,0.5,0.85,1.0,0.822,90.2,325,AGPL-3.0 (ou licence commerciale Artifex),PyMuPDF : blocs triés + find_tables() Markdown + images ≥160 px + OCR Tesseract des pages scannées (équivalent du pipeline MaintiDoc)
+pymupdf4llm,2.2,0.75,0.75,0.65,0.5,0.662,53.8,614,AGPL-3.0 (ou licence commerciale Artifex),"pymupdf4llm.to_markdown (titres, listes, tableaux Markdown, images)"
+llamaindex_pdfreader,0.8.0,0.875,0.938,0.0,0.0,0.453,74.6,159,MIT (pypdf : BSD-3),"LlamaIndex PDFReader local (pypdf), texte brut par page"
+llamaparse_agentic,API v2 (latest),1.0,0.75,0.8,1.0,0.887,162.8,54,"Service cloud propriétaire, payant au-delà du quota gratuit (crédits par page)","LlamaParse API v2, tier agentic (analyse par modèle), Markdown + images"
+llamaparse,API v2 (latest),1.0,0.75,0.8,1.0,0.887,148.5,53,"Service cloud propriétaire, payant au-delà du quota gratuit (crédits par page)","LlamaParse API v2, tier cost_effective, Markdown + images intégrées, OCR fr/en"

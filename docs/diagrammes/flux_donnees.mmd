@@ -1,5 +1,5 @@
 flowchart TB
-  SRC[PDF ou image] --> OCR[Extraction / OCR]
+  SRC[PDF, image ou vidéo] --> OCR[Extraction / OCR / métadonnées vidéo]
   OCR --> META[Découpage + métadonnées]
   META --> EMB[Embeddings]
   EMB --> STORE[(Stockage + index)]

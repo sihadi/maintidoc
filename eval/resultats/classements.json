@@ -1,0 +1,4508 @@
+{
+ "texte": {
+  "Q01": {
+   "duree_ms": 28524,
+   "resultats": [
+    {
+     "document_id": "02_fiche_symptomes_erreur_140_028",
+     "page": 1,
+     "reference": "02_fiche_symptomes_erreur_140_028 p.1",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "02_fiche_symptomes_erreur_140_2_029",
+     "page": 1,
+     "reference": "02_fiche_symptomes_erreur_140_2_029 p.1",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "maintenance_023",
+     "page": 5,
+     "reference": "maintenance_023 p.5",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "vjkodzajbqwowcz3_049",
+     "page": 81,
+     "reference": "vjkodzajbqwowcz3_049 p.81",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "maintenance_023",
+     "page": 5,
+     "reference": "maintenance_023 p.5",
+     "type": "text",
+     "score": 0.01538
+    },
+    {
+     "document_id": "20260701_mes_ventilateur_astral_resmed_courrier_medecins_036",
+     "page": 2,
+     "reference": "20260701_mes_ventilateur_astral_resmed_courrier_medecins_036 p.2",
+     "type": "text",
+     "score": 0.01515
+    },
+    {
+     "document_id": "278565_astral_100_150_clinical_guide_amer_spa_025",
+     "page": 177,
+     "reference": "278565_astral_100_150_clinical_guide_amer_spa_025 p.177",
+     "type": "text",
+     "score": 0.01493
+    },
+    {
+     "document_id": "278565_astral_100_150_clinical_guide_amer_spa_025",
+     "page": 177,
+     "reference": "278565_astral_100_150_clinical_guide_amer_spa_025 p.177",
+     "type": "text",
+     "score": 0.01471
+    },
+    {
+     "document_id": "maintenance_023",
+     "page": 5,
+     "reference": "maintenance_023 p.5",
+     "type": "page_scan",
+     "score": 0.01449
+    },
+    {
+     "document_id": "vjkodzajbqwowcz3_049",
+     "page": 81,
+     "reference": "vjkodzajbqwowcz3_049 p.81",
+     "type": "text",
+     "score": 0.01429
+    }
+   ]
+  },
+  "Q02": {
+   "duree_ms": 1275,
+   "resultats": [
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 150,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.150",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 149,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.149",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 150,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.150",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 150,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.150",
+     "type": "figure",
+     "score": 0.01562
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 150,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.150",
+     "type": "figure",
+     "score": 0.01538
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 150,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.150",
+     "type": "figure",
+     "score": 0.01515
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 150,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.150",
+     "type": "figure",
+     "score": 0.01493
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 150,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.150",
+     "type": "figure",
+     "score": 0.01471
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 150,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.150",
+     "type": "figure",
+     "score": 0.01449
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 150,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.150",
+     "type": "figure",
+     "score": 0.01429
+    }
+   ]
+  },
+  "Q03": {
+   "duree_ms": 1156,
+   "resultats": [
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 179,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.179",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "astral_100_150_user_guide_eur3_mul_041",
+     "page": 38,
+     "reference": "astral_100_150_user_guide_eur3_mul_041 p.38",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 56,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.56",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "astral_100_150_user_guide_eur3_mul_041",
+     "page": 38,
+     "reference": "astral_100_150_user_guide_eur3_mul_041 p.38",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 57,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.57",
+     "type": "text",
+     "score": 0.01538
+    },
+    {
+     "document_id": "astral_100_150_user_guide_fre_fre_042",
+     "page": 37,
+     "reference": "astral_100_150_user_guide_fre_fre_042 p.37",
+     "type": "text",
+     "score": 0.01515
+    },
+    {
+     "document_id": "astral_100_150_user_guide_fre_fre_042",
+     "page": 37,
+     "reference": "astral_100_150_user_guide_fre_fre_042 p.37",
+     "type": "text",
+     "score": 0.01493
+    },
+    {
+     "document_id": "278660_astral_100_150_user_guide_apac_multi_016",
+     "page": 74,
+     "reference": "278660_astral_100_150_user_guide_apac_multi_016 p.74",
+     "type": "text",
+     "score": 0.01471
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 181,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.181",
+     "type": "text",
+     "score": 0.01449
+    },
+    {
+     "document_id": "278579_astral_100_150_clinical_guide_row_eng_015",
+     "page": 168,
+     "reference": "278579_astral_100_150_clinical_guide_row_eng_015 p.168",
+     "type": "text",
+     "score": 0.01429
+    }
+   ]
+  },
+  "Q04": {
+   "duree_ms": 919,
+   "resultats": [
+    {
+     "document_id": "astral_045",
+     "page": 14,
+     "reference": "astral_045 p.14",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "astral_045",
+     "page": 14,
+     "reference": "astral_045 p.14",
+     "type": "page_scan",
+     "score": 0.01613
+    },
+    {
+     "document_id": "vjkodzajbqwowcz3_049",
+     "page": 71,
+     "reference": "vjkodzajbqwowcz3_049 p.71",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 149,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.149",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "vjkodzajbqwowcz3_049",
+     "page": 72,
+     "reference": "vjkodzajbqwowcz3_049 p.72",
+     "type": "figure",
+     "score": 0.01538
+    },
+    {
+     "document_id": "vjkodzajbqwowcz3_049",
+     "page": 72,
+     "reference": "vjkodzajbqwowcz3_049 p.72",
+     "type": "figure",
+     "score": 0.01515
+    },
+    {
+     "document_id": "vjkodzajbqwowcz3_049",
+     "page": 72,
+     "reference": "vjkodzajbqwowcz3_049 p.72",
+     "type": "figure",
+     "score": 0.01493
+    },
+    {
+     "document_id": "vjkodzajbqwowcz3_049",
+     "page": 72,
+     "reference": "vjkodzajbqwowcz3_049 p.72",
+     "type": "figure",
+     "score": 0.01471
+    },
+    {
+     "document_id": "vjkodzajbqwowcz3_049",
+     "page": 72,
+     "reference": "vjkodzajbqwowcz3_049 p.72",
+     "type": "figure",
+     "score": 0.01449
+    },
+    {
+     "document_id": "vjkodzajbqwowcz3_049",
+     "page": 72,
+     "reference": "vjkodzajbqwowcz3_049 p.72",
+     "type": "figure",
+     "score": 0.01429
+    }
+   ]
+  },
+  "Q05": {
+   "duree_ms": 1082,
+   "resultats": [
+    {
+     "document_id": "notice_utilisation_trilogy_evo_130",
+     "page": 104,
+     "reference": "notice_utilisation_trilogy_evo_130 p.104",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "notice_utilisation_trilogy_evo_130",
+     "page": 105,
+     "reference": "notice_utilisation_trilogy_evo_130 p.105",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "proc_filtre_trilogy_piegee",
+     "page": 1,
+     "reference": "proc_filtre_trilogy_piegee p.1",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "notice_utilisation_trilogy_evo_130",
+     "page": 47,
+     "reference": "notice_utilisation_trilogy_evo_130 p.47",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "trilogy_evo_ventilator_114",
+     "page": 71,
+     "reference": "trilogy_evo_ventilator_114 p.71",
+     "type": "text",
+     "score": 0.01538
+    },
+    {
+     "document_id": "trilogyz_z506120706288_125",
+     "page": 104,
+     "reference": "trilogyz_z506120706288_125 p.104",
+     "type": "text",
+     "score": 0.01515
+    },
+    {
+     "document_id": "trilogy_evo_clinical_manual_122",
+     "page": 109,
+     "reference": "trilogy_evo_clinical_manual_122 p.109",
+     "type": "text",
+     "score": 0.01493
+    },
+    {
+     "document_id": "notice_utilisation_trilogy_evo_130",
+     "page": 11,
+     "reference": "notice_utilisation_trilogy_evo_130 p.11",
+     "type": "text",
+     "score": 0.01471
+    },
+    {
+     "document_id": "trilogy_evo_quick_start_guide_for_caregivers_124",
+     "page": 5,
+     "reference": "trilogy_evo_quick_start_guide_for_caregivers_124 p.5",
+     "type": "text",
+     "score": 0.01449
+    },
+    {
+     "document_id": "trilogy_evo_qsg_caregivers_123",
+     "page": 5,
+     "reference": "trilogy_evo_qsg_caregivers_123 p.5",
+     "type": "text",
+     "score": 0.01429
+    }
+   ]
+  },
+  "Q06": {
+   "duree_ms": 1120,
+   "resultats": [
+    {
+     "document_id": "syn_proc_filtre_ventilation_v1",
+     "page": 1,
+     "reference": "syn_proc_filtre_ventilation_v1 p.1",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "syn_proc_filtre_ventilation_v2",
+     "page": 1,
+     "reference": "syn_proc_filtre_ventilation_v2 p.1",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "trilogy_evo_clinical_manual_122",
+     "page": 111,
+     "reference": "trilogy_evo_clinical_manual_122 p.111",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "trilogy_evo_ventilator_114",
+     "page": 73,
+     "reference": "trilogy_evo_ventilator_114 p.73",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "trilogyz_z506120706288_125",
+     "page": 106,
+     "reference": "trilogyz_z506120706288_125 p.106",
+     "type": "text",
+     "score": 0.01538
+    },
+    {
+     "document_id": "trilogy_evo_ventilator_114",
+     "page": 71,
+     "reference": "trilogy_evo_ventilator_114 p.71",
+     "type": "text",
+     "score": 0.01515
+    },
+    {
+     "document_id": "trilogy_evo_clinical_manual_122",
+     "page": 109,
+     "reference": "trilogy_evo_clinical_manual_122 p.109",
+     "type": "text",
+     "score": 0.01493
+    },
+    {
+     "document_id": "syn_proc_filtre_ventilation_v1",
+     "page": 1,
+     "reference": "syn_proc_filtre_ventilation_v1 p.1",
+     "type": "text",
+     "score": 0.01471
+    },
+    {
+     "document_id": "notice_utilisation_trilogy_evo_130",
+     "page": 106,
+     "reference": "notice_utilisation_trilogy_evo_130 p.106",
+     "type": "text",
+     "score": 0.01449
+    },
+    {
+     "document_id": "trilogyz_z506120706288_125",
+     "page": 104,
+     "reference": "trilogyz_z506120706288_125 p.104",
+     "type": "text",
+     "score": 0.01429
+    }
+   ]
+  },
+  "Q07": {
+   "duree_ms": 935,
+   "resultats": [
+    {
+     "document_id": "20230608_mes_trilogy_philips_128",
+     "page": 5,
+     "reference": "20230608_mes_trilogy_philips_128 p.5",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "20230608_mes_trilogy_philips_128",
+     "page": 6,
+     "reference": "20230608_mes_trilogy_philips_128 p.6",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "astral_100_150_user_guide_eur3_mul_041",
+     "page": 73,
+     "reference": "astral_100_150_user_guide_eur3_mul_041 p.73",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 149,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.149",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "luisa_ventilation_user_manual_fr_68652_110",
+     "page": 20,
+     "reference": "luisa_ventilation_user_manual_fr_68652_110 p.20",
+     "type": "text",
+     "score": 0.01538
+    },
+    {
+     "document_id": "astral_100_150_user_guide_fre_fre_042",
+     "page": 72,
+     "reference": "astral_100_150_user_guide_fre_fre_042 p.72",
+     "type": "text",
+     "score": 0.01515
+    },
+    {
+     "document_id": "3wgcgiefufguy2jk_039",
+     "page": 62,
+     "reference": "3wgcgiefufguy2jk_039 p.62",
+     "type": "text",
+     "score": 0.01493
+    },
+    {
+     "document_id": "3wgcgiefufguy2jk_039",
+     "page": 62,
+     "reference": "3wgcgiefufguy2jk_039 p.62",
+     "type": "figure",
+     "score": 0.01471
+    },
+    {
+     "document_id": "3wgcgiefufguy2jk_039",
+     "page": 62,
+     "reference": "3wgcgiefufguy2jk_039 p.62",
+     "type": "figure",
+     "score": 0.01449
+    },
+    {
+     "document_id": "3wgcgiefufguy2jk_039",
+     "page": 62,
+     "reference": "3wgcgiefufguy2jk_039 p.62",
+     "type": "figure",
+     "score": 0.01429
+    }
+   ]
+  },
+  "Q08": {
+   "duree_ms": 1053,
+   "resultats": [
+    {
+     "document_id": "trilogyz_z506120706288_125",
+     "page": 10,
+     "reference": "trilogyz_z506120706288_125 p.10",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "trilogy_evo_clinical_manual_122",
+     "page": 73,
+     "reference": "trilogy_evo_clinical_manual_122 p.73",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "trilogy_evo_ventilator_114",
+     "page": 36,
+     "reference": "trilogy_evo_ventilator_114 p.36",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "trilogy_evo_ventilator_114",
+     "page": 11,
+     "reference": "trilogy_evo_ventilator_114 p.11",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "notice_utilisation_trilogy_evo_130",
+     "page": 69,
+     "reference": "notice_utilisation_trilogy_evo_130 p.69",
+     "type": "text",
+     "score": 0.01538
+    },
+    {
+     "document_id": "notice_utilisation_trilogy_evo_130",
+     "page": 62,
+     "reference": "notice_utilisation_trilogy_evo_130 p.62",
+     "type": "text",
+     "score": 0.01515
+    },
+    {
+     "document_id": "trilogy_evo_livret_final_134",
+     "page": 6,
+     "reference": "trilogy_evo_livret_final_134 p.6",
+     "type": "figure",
+     "score": 0.01493
+    },
+    {
+     "document_id": "trilogy_evo_livret_final_134",
+     "page": 6,
+     "reference": "trilogy_evo_livret_final_134 p.6",
+     "type": "figure",
+     "score": 0.01471
+    },
+    {
+     "document_id": "trilogy_evo_livret_final_134",
+     "page": 6,
+     "reference": "trilogy_evo_livret_final_134 p.6",
+     "type": "figure",
+     "score": 0.01449
+    },
+    {
+     "document_id": "trilogy_evo_livret_final_134",
+     "page": 6,
+     "reference": "trilogy_evo_livret_final_134 p.6",
+     "type": "text",
+     "score": 0.01429
+    }
+   ]
+  },
+  "Q09": {
+   "duree_ms": 1128,
+   "resultats": [
+    {
+     "document_id": "syn_proc_controle_batterie_ventilateur_v1",
+     "page": 1,
+     "reference": "syn_proc_controle_batterie_ventilateur_v1 p.1",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "syn_proc_filtre_ventilation_v2",
+     "page": 1,
+     "reference": "syn_proc_filtre_ventilation_v2 p.1",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "20260701_mes_ventilateur_astral_resmed_courrier_medecins_036",
+     "page": 6,
+     "reference": "20260701_mes_ventilateur_astral_resmed_courrier_medecins_036 p.6",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "vjkodzajbqwowcz3_049",
+     "page": 52,
+     "reference": "vjkodzajbqwowcz3_049 p.52",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "20260701_mes_ventilateur_astral_resmed_courrier_psad_038",
+     "page": 9,
+     "reference": "20260701_mes_ventilateur_astral_resmed_courrier_psad_038 p.9",
+     "type": "text",
+     "score": 0.01538
+    },
+    {
+     "document_id": "3wgcgiefufguy2jk_039",
+     "page": 45,
+     "reference": "3wgcgiefufguy2jk_039 p.45",
+     "type": "text",
+     "score": 0.01515
+    },
+    {
+     "document_id": "syn_proc_controle_batterie_ventilateur_v1",
+     "page": 1,
+     "reference": "syn_proc_controle_batterie_ventilateur_v1 p.1",
+     "type": "table",
+     "score": 0.01493
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 74,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.74",
+     "type": "text",
+     "score": 0.01471
+    },
+    {
+     "document_id": "278565_astral_100_150_clinical_guide_amer_spa_025",
+     "page": 144,
+     "reference": "278565_astral_100_150_clinical_guide_amer_spa_025 p.144",
+     "type": "text",
+     "score": 0.01449
+    },
+    {
+     "document_id": "278565_astral_100_150_clinical_guide_amer_spa_025",
+     "page": 71,
+     "reference": "278565_astral_100_150_clinical_guide_amer_spa_025 p.71",
+     "type": "text",
+     "score": 0.01429
+    }
+   ]
+  },
+  "Q10": {
+   "duree_ms": 843,
+   "resultats": [
+    {
+     "document_id": "ybrggdiwcavvbsey_204",
+     "page": 160,
+     "reference": "ybrggdiwcavvbsey_204 p.160",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "rad_7_handleiding_french_0_203",
+     "page": 160,
+     "reference": "rad_7_handleiding_french_0_203 p.160",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "ybrggdiwcavvbsey_204",
+     "page": 160,
+     "reference": "ybrggdiwcavvbsey_204 p.160",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "rad_7_handleiding_french_0_203",
+     "page": 160,
+     "reference": "rad_7_handleiding_french_0_203 p.160",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "lab_7247k_200",
+     "page": 145,
+     "reference": "lab_7247k_200 p.145",
+     "type": "text",
+     "score": 0.01538
+    },
+    {
+     "document_id": "lab_7247k_200",
+     "page": 144,
+     "reference": "lab_7247k_200 p.144",
+     "type": "text",
+     "score": 0.01515
+    },
+    {
+     "document_id": "lab_7247k_200",
+     "page": 145,
+     "reference": "lab_7247k_200 p.145",
+     "type": "text",
+     "score": 0.01493
+    },
+    {
+     "document_id": "lab_5475l_master_194",
+     "page": 144,
+     "reference": "lab_5475l_master_194 p.144",
+     "type": "text",
+     "score": 0.01471
+    },
+    {
+     "document_id": "rad_7_handleiding_french_0_203",
+     "page": 161,
+     "reference": "rad_7_handleiding_french_0_203 p.161",
+     "type": "text",
+     "score": 0.01449
+    },
+    {
+     "document_id": "ybrggdiwcavvbsey_204",
+     "page": 161,
+     "reference": "ybrggdiwcavvbsey_204 p.161",
+     "type": "text",
+     "score": 0.01429
+    }
+   ]
+  },
+  "Q11": {
+   "duree_ms": 1107,
+   "resultats": [
+    {
+     "document_id": "hb_007601_maintenance_checklist_209",
+     "page": 1,
+     "reference": "hb_007601_maintenance_checklist_209 p.1",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "hb_005771_p_sdms_instructionmanual_en_208",
+     "page": 65,
+     "reference": "hb_005771_p_sdms_instructionmanual_en_208 p.65",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "tcfkaimwehn2kxhc_213",
+     "page": 53,
+     "reference": "tcfkaimwehn2kxhc_213 p.53",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "hb_005773_k_sdms_instructionmanual_fr_221",
+     "page": 57,
+     "reference": "hb_005773_k_sdms_instructionmanual_fr_221 p.57",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "hb_005773_m_sdms_instructionmanual_fr_web_222",
+     "page": 65,
+     "reference": "hb_005773_m_sdms_instructionmanual_fr_web_222 p.65",
+     "type": "text",
+     "score": 0.01538
+    },
+    {
+     "document_id": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223",
+     "page": 69,
+     "reference": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223 p.69",
+     "type": "text",
+     "score": 0.01515
+    },
+    {
+     "document_id": "hbq_11_v4_hb_005752_z_sdm_technical_manual_210",
+     "page": 159,
+     "reference": "hbq_11_v4_hb_005752_z_sdm_technical_manual_210 p.159",
+     "type": "text",
+     "score": 0.01493
+    },
+    {
+     "document_id": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223",
+     "page": 70,
+     "reference": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223 p.70",
+     "type": "text",
+     "score": 0.01471
+    },
+    {
+     "document_id": "hb_005773_m_sdms_instructionmanual_fr_web_222",
+     "page": 66,
+     "reference": "hb_005773_m_sdms_instructionmanual_fr_web_222 p.66",
+     "type": "text",
+     "score": 0.01449
+    },
+    {
+     "document_id": "hb_005773_k_sdms_instructionmanual_fr_221",
+     "page": 58,
+     "reference": "hb_005773_k_sdms_instructionmanual_fr_221 p.58",
+     "type": "text",
+     "score": 0.01429
+    }
+   ]
+  },
+  "Q12": {
+   "duree_ms": 1067,
+   "resultats": [
+    {
+     "document_id": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223",
+     "page": 32,
+     "reference": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223 p.32",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "hb_005752_t_sdm_technical_manual_207",
+     "page": 132,
+     "reference": "hb_005752_t_sdm_technical_manual_207 p.132",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "hb_005773_k_sdms_instructionmanual_fr_221",
+     "page": 21,
+     "reference": "hb_005773_k_sdms_instructionmanual_fr_221 p.21",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "hb_005773_k_sdms_instructionmanual_fr_221",
+     "page": 12,
+     "reference": "hb_005773_k_sdms_instructionmanual_fr_221 p.12",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223",
+     "page": 31,
+     "reference": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223 p.31",
+     "type": "text",
+     "score": 0.01538
+    },
+    {
+     "document_id": "hb_005773_m_sdms_instructionmanual_fr_web_222",
+     "page": 30,
+     "reference": "hb_005773_m_sdms_instructionmanual_fr_web_222 p.30",
+     "type": "text",
+     "score": 0.01515
+    },
+    {
+     "document_id": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223",
+     "page": 28,
+     "reference": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223 p.28",
+     "type": "text",
+     "score": 0.01493
+    },
+    {
+     "document_id": "hb_005773_m_sdms_instructionmanual_fr_web_222",
+     "page": 27,
+     "reference": "hb_005773_m_sdms_instructionmanual_fr_web_222 p.27",
+     "type": "text",
+     "score": 0.01471
+    },
+    {
+     "document_id": "hb_005773_k_sdms_instructionmanual_fr_221",
+     "page": 22,
+     "reference": "hb_005773_k_sdms_instructionmanual_fr_221 p.22",
+     "type": "text",
+     "score": 0.01449
+    },
+    {
+     "document_id": "hb_005773_k_sdms_instructionmanual_fr_221",
+     "page": 21,
+     "reference": "hb_005773_k_sdms_instructionmanual_fr_221 p.21",
+     "type": "text",
+     "score": 0.01429
+    }
+   ]
+  },
+  "Q13": {
+   "duree_ms": 1102,
+   "resultats": [
+    {
+     "document_id": "lab_7247k_200",
+     "page": 127,
+     "reference": "lab_7247k_200 p.127",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "lab_7247k_200",
+     "page": 143,
+     "reference": "lab_7247k_200 p.143",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "ybrggdiwcavvbsey_204",
+     "page": 158,
+     "reference": "ybrggdiwcavvbsey_204 p.158",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "rad_7_handleiding_french_0_203",
+     "page": 158,
+     "reference": "rad_7_handleiding_french_0_203 p.158",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "lab_7247k_200",
+     "page": 144,
+     "reference": "lab_7247k_200 p.144",
+     "type": "text",
+     "score": 0.01538
+    },
+    {
+     "document_id": "rad_7_handleiding_french_0_203",
+     "page": 159,
+     "reference": "rad_7_handleiding_french_0_203 p.159",
+     "type": "text",
+     "score": 0.01515
+    },
+    {
+     "document_id": "ybrggdiwcavvbsey_204",
+     "page": 159,
+     "reference": "ybrggdiwcavvbsey_204 p.159",
+     "type": "text",
+     "score": 0.01493
+    },
+    {
+     "document_id": "lab_7247k_200",
+     "page": 127,
+     "reference": "lab_7247k_200 p.127",
+     "type": "table",
+     "score": 0.01471
+    },
+    {
+     "document_id": "lab_5475l_master_194",
+     "page": 126,
+     "reference": "lab_5475l_master_194 p.126",
+     "type": "text",
+     "score": 0.01449
+    },
+    {
+     "document_id": "rad_7_handleiding_french_0_203",
+     "page": 159,
+     "reference": "rad_7_handleiding_french_0_203 p.159",
+     "type": "text",
+     "score": 0.01429
+    }
+   ]
+  },
+  "Q14": {
+   "duree_ms": 924,
+   "resultats": [
+    {
+     "document_id": "tcom_instruction_manual_es_216",
+     "page": 73,
+     "reference": "tcom_instruction_manual_es_216 p.73",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "hb_005752_t_sdm_technical_manual_207",
+     "page": 59,
+     "reference": "hb_005752_t_sdm_technical_manual_207 p.59",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "tcom_instruction_manual_es_216",
+     "page": 70,
+     "reference": "tcom_instruction_manual_es_216 p.70",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "hbq_11_v4_hb_005752_z_sdm_technical_manual_210",
+     "page": 59,
+     "reference": "hbq_11_v4_hb_005752_z_sdm_technical_manual_210 p.59",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "tcom_instruction_manual_es_216",
+     "page": 70,
+     "reference": "tcom_instruction_manual_es_216 p.70",
+     "type": "text",
+     "score": 0.01538
+    },
+    {
+     "document_id": "hbq_11_v4_hb_005752_z_sdm_technical_manual_210",
+     "page": 56,
+     "reference": "hbq_11_v4_hb_005752_z_sdm_technical_manual_210 p.56",
+     "type": "text",
+     "score": 0.01515
+    },
+    {
+     "document_id": "hbq_11_v4_hb_005752_z_sdm_technical_manual_210",
+     "page": 70,
+     "reference": "hbq_11_v4_hb_005752_z_sdm_technical_manual_210 p.70",
+     "type": "text",
+     "score": 0.01493
+    },
+    {
+     "document_id": "tcom_service_manual_eng_215",
+     "page": 38,
+     "reference": "tcom_service_manual_eng_215 p.38",
+     "type": "table",
+     "score": 0.01471
+    },
+    {
+     "document_id": "hbq_11_v4_hb_005752_z_sdm_technical_manual_210",
+     "page": 59,
+     "reference": "hbq_11_v4_hb_005752_z_sdm_technical_manual_210 p.59",
+     "type": "table",
+     "score": 0.01449
+    },
+    {
+     "document_id": "hb_005752_t_sdm_technical_manual_207",
+     "page": 77,
+     "reference": "hb_005752_t_sdm_technical_manual_207 p.77",
+     "type": "text",
+     "score": 0.01429
+    }
+   ]
+  },
+  "Q15": {
+   "duree_ms": 956,
+   "resultats": [
+    {
+     "document_id": "278565_astral_100_150_clinical_guide_amer_spa_025",
+     "page": 149,
+     "reference": "278565_astral_100_150_clinical_guide_amer_spa_025 p.149",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "astral100_150_046",
+     "page": 12,
+     "reference": "astral100_150_046 p.12",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "278660_astral_100_150_user_guide_apac_multi_016",
+     "page": 91,
+     "reference": "278660_astral_100_150_user_guide_apac_multi_016 p.91",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "278660_astral_100_150_user_guide_apac_multi_016",
+     "page": 91,
+     "reference": "278660_astral_100_150_user_guide_apac_multi_016 p.91",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "images_18_065",
+     "page": 1,
+     "reference": "images_18_065 p.1",
+     "type": "image",
+     "score": 0.01538
+    },
+    {
+     "document_id": "278660_astral_100_150_user_guide_apac_multi_016",
+     "page": 68,
+     "reference": "278660_astral_100_150_user_guide_apac_multi_016 p.68",
+     "type": "text",
+     "score": 0.01515
+    },
+    {
+     "document_id": "astral_045",
+     "page": 19,
+     "reference": "astral_045 p.19",
+     "type": "text",
+     "score": 0.01493
+    },
+    {
+     "document_id": "astral_045",
+     "page": 19,
+     "reference": "astral_045 p.19",
+     "type": "page_scan",
+     "score": 0.01471
+    },
+    {
+     "document_id": "astral_100_150_user_guide_apac_eng_019",
+     "page": 61,
+     "reference": "astral_100_150_user_guide_apac_eng_019 p.61",
+     "type": "text",
+     "score": 0.01449
+    },
+    {
+     "document_id": "278579_astral_100_150_clinical_guide_row_eng_015",
+     "page": 6,
+     "reference": "278579_astral_100_150_clinical_guide_row_eng_015 p.6",
+     "type": "text",
+     "score": 0.01429
+    }
+   ]
+  },
+  "Q16": {
+   "duree_ms": 991,
+   "resultats": [
+    {
+     "document_id": "luisa_ventilation_user_manual_en_68691_108",
+     "page": 9,
+     "reference": "luisa_ventilation_user_manual_en_68691_108 p.9",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "luisa_manual_107",
+     "page": 9,
+     "reference": "luisa_manual_107 p.9",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "luisa_ventilation_user_manual_fr_68692_111",
+     "page": 10,
+     "reference": "luisa_ventilation_user_manual_fr_68692_111 p.10",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "trilogy_evo_clinical_manual_122",
+     "page": 16,
+     "reference": "trilogy_evo_clinical_manual_122 p.16",
+     "type": "table",
+     "score": 0.01562
+    },
+    {
+     "document_id": "notice_utilisation_trilogy_evo_130",
+     "page": 15,
+     "reference": "notice_utilisation_trilogy_evo_130 p.15",
+     "type": "table",
+     "score": 0.01538
+    },
+    {
+     "document_id": "trilogy_evo_ventilator_114",
+     "page": 67,
+     "reference": "trilogy_evo_ventilator_114 p.67",
+     "type": "text",
+     "score": 0.01515
+    },
+    {
+     "document_id": "luisa_manual_107",
+     "page": 9,
+     "reference": "luisa_manual_107 p.9",
+     "type": "table",
+     "score": 0.01493
+    },
+    {
+     "document_id": "luisa_ventilation_user_manual_en_68691_108",
+     "page": 9,
+     "reference": "luisa_ventilation_user_manual_en_68691_108 p.9",
+     "type": "table",
+     "score": 0.01471
+    },
+    {
+     "document_id": "trilogyz_z506120706288_125",
+     "page": 211,
+     "reference": "trilogyz_z506120706288_125 p.211",
+     "type": "text",
+     "score": 0.01449
+    },
+    {
+     "document_id": "278660_astral_100_150_user_guide_apac_multi_016",
+     "page": 12,
+     "reference": "278660_astral_100_150_user_guide_apac_multi_016 p.12",
+     "type": "text",
+     "score": 0.01429
+    }
+   ]
+  },
+  "Q17": {
+   "duree_ms": 795,
+   "resultats": [
+    {
+     "document_id": "luisa_manual_107",
+     "page": 19,
+     "reference": "luisa_manual_107 p.19",
+     "type": "table",
+     "score": 0.01639
+    },
+    {
+     "document_id": "astral_hd100_150_guide_rapide_044",
+     "page": 3,
+     "reference": "astral_hd100_150_guide_rapide_044 p.3",
+     "type": "table",
+     "score": 0.01613
+    },
+    {
+     "document_id": "astral_quick_setup_guide_amer_fre_048",
+     "page": 4,
+     "reference": "astral_quick_setup_guide_amer_fre_048 p.4",
+     "type": "table",
+     "score": 0.01587
+    },
+    {
+     "document_id": "278579_astral_100_150_clinical_guide_row_eng_015",
+     "page": 23,
+     "reference": "278579_astral_100_150_clinical_guide_row_eng_015 p.23",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "quick_circuit_setup_for_the_trilogy_100_v1_121",
+     "page": 2,
+     "reference": "quick_circuit_setup_for_the_trilogy_100_v1_121 p.2",
+     "type": "text",
+     "score": 0.01538
+    },
+    {
+     "document_id": "278660_astral_100_150_user_guide_apac_multi_016",
+     "page": 28,
+     "reference": "278660_astral_100_150_user_guide_apac_multi_016 p.28",
+     "type": "figure",
+     "score": 0.01515
+    },
+    {
+     "document_id": "278660_astral_100_150_user_guide_apac_multi_016",
+     "page": 28,
+     "reference": "278660_astral_100_150_user_guide_apac_multi_016 p.28",
+     "type": "figure",
+     "score": 0.01493
+    },
+    {
+     "document_id": "278660_astral_100_150_user_guide_apac_multi_016",
+     "page": 28,
+     "reference": "278660_astral_100_150_user_guide_apac_multi_016 p.28",
+     "type": "figure",
+     "score": 0.01471
+    },
+    {
+     "document_id": "278660_astral_100_150_user_guide_apac_multi_016",
+     "page": 28,
+     "reference": "278660_astral_100_150_user_guide_apac_multi_016 p.28",
+     "type": "figure",
+     "score": 0.01449
+    },
+    {
+     "document_id": "278660_astral_100_150_user_guide_apac_multi_016",
+     "page": 28,
+     "reference": "278660_astral_100_150_user_guide_apac_multi_016 p.28",
+     "type": "figure",
+     "score": 0.01429
+    }
+   ]
+  },
+  "Q18": {
+   "duree_ms": 1046,
+   "resultats": [
+    {
+     "document_id": "astral_045",
+     "page": 10,
+     "reference": "astral_045 p.10",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "astral_045",
+     "page": 10,
+     "reference": "astral_045 p.10",
+     "type": "page_scan",
+     "score": 0.01613
+    },
+    {
+     "document_id": "astral_livret_final_129",
+     "page": 5,
+     "reference": "astral_livret_final_129 p.5",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "astral_100_150_user_guide_eur3_mul_041",
+     "page": 315,
+     "reference": "astral_100_150_user_guide_eur3_mul_041 p.315",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "278579_astral_100_150_clinical_guide_row_eng_015",
+     "page": 28,
+     "reference": "278579_astral_100_150_clinical_guide_row_eng_015 p.28",
+     "type": "text",
+     "score": 0.01538
+    },
+    {
+     "document_id": "150_en_video_version_sous_titree_051",
+     "page": null,
+     "reference": "150_en_video_version_sous_titree_051 00:05:31",
+     "type": "transcript",
+     "score": 0.01515
+    },
+    {
+     "document_id": "astral_livret_final_047",
+     "page": 5,
+     "reference": "astral_livret_final_047 p.5",
+     "type": "text",
+     "score": 0.01493
+    },
+    {
+     "document_id": "278660_astral_100_150_user_guide_apac_multi_016",
+     "page": 103,
+     "reference": "278660_astral_100_150_user_guide_apac_multi_016 p.103",
+     "type": "text",
+     "score": 0.01471
+    },
+    {
+     "document_id": "luisa_ventilation_user_manual_fr_68692_111",
+     "page": 11,
+     "reference": "luisa_ventilation_user_manual_fr_68692_111 p.11",
+     "type": "text",
+     "score": 0.01449
+    },
+    {
+     "document_id": "trilogy_evo_livret_final_134",
+     "page": 3,
+     "reference": "trilogy_evo_livret_final_134 p.3",
+     "type": "text",
+     "score": 0.01429
+    }
+   ]
+  },
+  "Q19": {
+   "duree_ms": 1079,
+   "resultats": [
+    {
+     "document_id": "tcom_instruction_manual_fr_227",
+     "page": 62,
+     "reference": "tcom_instruction_manual_fr_227 p.62",
+     "type": "table",
+     "score": 0.01639
+    },
+    {
+     "document_id": "hb_005773_m_sdms_instructionmanual_fr_web_222",
+     "page": 41,
+     "reference": "hb_005773_m_sdms_instructionmanual_fr_web_222 p.41",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "guide_util_sentec_fw_8_01_vstats_4_0_219",
+     "page": 13,
+     "reference": "guide_util_sentec_fw_8_01_vstats_4_0_219 p.13",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "guide_dutilisation_sentec_218",
+     "page": 7,
+     "reference": "guide_dutilisation_sentec_218 p.7",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "hb_005773_k_sdms_instructionmanual_fr_221",
+     "page": 31,
+     "reference": "hb_005773_k_sdms_instructionmanual_fr_221 p.31",
+     "type": "table",
+     "score": 0.01538
+    },
+    {
+     "document_id": "guide_dutilisation_sentec_218",
+     "page": 8,
+     "reference": "guide_dutilisation_sentec_218 p.8",
+     "type": "figure",
+     "score": 0.01515
+    },
+    {
+     "document_id": "hb_005773_k_sdms_instructionmanual_fr_221",
+     "page": 31,
+     "reference": "hb_005773_k_sdms_instructionmanual_fr_221 p.31",
+     "type": "text",
+     "score": 0.01493
+    },
+    {
+     "document_id": "guide_util_sentec_fw_8_01_vstats_4_0_219",
+     "page": 12,
+     "reference": "guide_util_sentec_fw_8_01_vstats_4_0_219 p.12",
+     "type": "figure",
+     "score": 0.01471
+    },
+    {
+     "document_id": "guide_util_sentec_fw_8_01_vstats_4_0_219",
+     "page": 12,
+     "reference": "guide_util_sentec_fw_8_01_vstats_4_0_219 p.12",
+     "type": "figure",
+     "score": 0.01449
+    },
+    {
+     "document_id": "guide_util_sentec_fw_8_01_vstats_4_0_219",
+     "page": 13,
+     "reference": "guide_util_sentec_fw_8_01_vstats_4_0_219 p.13",
+     "type": "figure",
+     "score": 0.01429
+    }
+   ]
+  },
+  "Q20": {
+   "duree_ms": 932,
+   "resultats": [
+    {
+     "document_id": "trilogyz_z506120706288_125",
+     "page": 104,
+     "reference": "trilogyz_z506120706288_125 p.104",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "20230608_mes_trilogy_philips_128",
+     "page": 5,
+     "reference": "20230608_mes_trilogy_philips_128 p.5",
+     "type": "figure",
+     "score": 0.01613
+    },
+    {
+     "document_id": "trilogy_evo_clinical_manual_122",
+     "page": 109,
+     "reference": "trilogy_evo_clinical_manual_122 p.109",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "trilogy_evo_ventilator_114",
+     "page": 71,
+     "reference": "trilogy_evo_ventilator_114 p.71",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "notice_utilisation_trilogy_evo_130",
+     "page": 104,
+     "reference": "notice_utilisation_trilogy_evo_130 p.104",
+     "type": "text",
+     "score": 0.01538
+    },
+    {
+     "document_id": "trilogyz_z506120706288_125",
+     "page": 256,
+     "reference": "trilogyz_z506120706288_125 p.256",
+     "type": "text",
+     "score": 0.01515
+    },
+    {
+     "document_id": "20230608_mes_trilogy_philips_128",
+     "page": 5,
+     "reference": "20230608_mes_trilogy_philips_128 p.5",
+     "type": "figure",
+     "score": 0.01493
+    },
+    {
+     "document_id": "notice_utilisation_trilogy_evo_130",
+     "page": 106,
+     "reference": "notice_utilisation_trilogy_evo_130 p.106",
+     "type": "figure",
+     "score": 0.01471
+    },
+    {
+     "document_id": "trilogy_evo_ventilator_114",
+     "page": 71,
+     "reference": "trilogy_evo_ventilator_114 p.71",
+     "type": "text",
+     "score": 0.01449
+    },
+    {
+     "document_id": "notice_utilisation_trilogy_evo_130",
+     "page": 104,
+     "reference": "notice_utilisation_trilogy_evo_130 p.104",
+     "type": "figure",
+     "score": 0.01429
+    }
+   ]
+  }
+ },
+ "texte_images": {
+  "Q01": {
+   "duree_ms": 14909,
+   "resultats": [
+    {
+     "document_id": "02_fiche_symptomes_erreur_140_028",
+     "page": 1,
+     "reference": "02_fiche_symptomes_erreur_140_028 p.1",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "astral_100_150_user_guide_eur3_mul_041",
+     "page": 322,
+     "reference": "astral_100_150_user_guide_eur3_mul_041 p.322",
+     "type": "figure",
+     "score": 0.01639
+    },
+    {
+     "document_id": "02_fiche_symptomes_erreur_140_2_029",
+     "page": 1,
+     "reference": "02_fiche_symptomes_erreur_140_2_029 p.1",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "astral100_150_046",
+     "page": 7,
+     "reference": "astral100_150_046 p.7",
+     "type": "page_scan",
+     "score": 0.01613
+    },
+    {
+     "document_id": "maintenance_023",
+     "page": 5,
+     "reference": "maintenance_023 p.5",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "astral_hd100_150_guide_rapide_044",
+     "page": 5,
+     "reference": "astral_hd100_150_guide_rapide_044 p.5",
+     "type": "figure",
+     "score": 0.01587
+    },
+    {
+     "document_id": "vjkodzajbqwowcz3_049",
+     "page": 81,
+     "reference": "vjkodzajbqwowcz3_049 p.81",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "astral100_150_046",
+     "page": 2,
+     "reference": "astral100_150_046 p.2",
+     "type": "page_scan",
+     "score": 0.01562
+    },
+    {
+     "document_id": "maintenance_023",
+     "page": 5,
+     "reference": "maintenance_023 p.5",
+     "type": "text",
+     "score": 0.01538
+    },
+    {
+     "document_id": "astral_100_150_user_guide_eur3_mul_041",
+     "page": 270,
+     "reference": "astral_100_150_user_guide_eur3_mul_041 p.270",
+     "type": "figure",
+     "score": 0.01538
+    }
+   ]
+  },
+  "Q02": {
+   "duree_ms": 1501,
+   "resultats": [
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 150,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.150",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "ltv_5_circuits_astral_021",
+     "page": 10,
+     "reference": "ltv_5_circuits_astral_021 p.10",
+     "type": "figure",
+     "score": 0.01639
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 149,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.149",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "150_en_video_version_sous_titree_051",
+     "page": null,
+     "reference": "150_en_video_version_sous_titree_051 00:01:25",
+     "type": "video_frame",
+     "score": 0.01613
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 150,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.150",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "quick_circuit_setup_for_the_trilogy_100_v1_121",
+     "page": 1,
+     "reference": "quick_circuit_setup_for_the_trilogy_100_v1_121 p.1",
+     "type": "figure",
+     "score": 0.01587
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 150,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.150",
+     "type": "figure",
+     "score": 0.01562
+    },
+    {
+     "document_id": "ltv_5_circuits_astral_021",
+     "page": 6,
+     "reference": "ltv_5_circuits_astral_021 p.6",
+     "type": "figure",
+     "score": 0.01562
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 150,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.150",
+     "type": "figure",
+     "score": 0.01538
+    },
+    {
+     "document_id": "quick_circuit_setup_for_the_trilogy_100_v1_121",
+     "page": 2,
+     "reference": "quick_circuit_setup_for_the_trilogy_100_v1_121 p.2",
+     "type": "figure",
+     "score": 0.01538
+    }
+   ]
+  },
+  "Q03": {
+   "duree_ms": 1652,
+   "resultats": [
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 179,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.179",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "278579_astral_100_150_clinical_guide_row_eng_015",
+     "page": 51,
+     "reference": "278579_astral_100_150_clinical_guide_row_eng_015 p.51",
+     "type": "figure",
+     "score": 0.01639
+    },
+    {
+     "document_id": "astral_100_150_user_guide_eur3_mul_041",
+     "page": 38,
+     "reference": "astral_100_150_user_guide_eur3_mul_041 p.38",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 25,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.25",
+     "type": "figure",
+     "score": 0.01613
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 56,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.56",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "278579_astral_100_150_clinical_guide_row_eng_015",
+     "page": 24,
+     "reference": "278579_astral_100_150_clinical_guide_row_eng_015 p.24",
+     "type": "figure",
+     "score": 0.01587
+    },
+    {
+     "document_id": "astral_100_150_user_guide_eur3_mul_041",
+     "page": 38,
+     "reference": "astral_100_150_user_guide_eur3_mul_041 p.38",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 55,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.55",
+     "type": "figure",
+     "score": 0.01562
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 57,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.57",
+     "type": "text",
+     "score": 0.01538
+    },
+    {
+     "document_id": "278579_astral_100_150_clinical_guide_row_eng_015",
+     "page": 95,
+     "reference": "278579_astral_100_150_clinical_guide_row_eng_015 p.95",
+     "type": "figure",
+     "score": 0.01538
+    }
+   ]
+  },
+  "Q04": {
+   "duree_ms": 1373,
+   "resultats": [
+    {
+     "document_id": "3wgcgiefufguy2jk_039",
+     "page": 62,
+     "reference": "3wgcgiefufguy2jk_039 p.62",
+     "type": "figure",
+     "score": 0.02769
+    },
+    {
+     "document_id": "3wgcgiefufguy2jk_039",
+     "page": 62,
+     "reference": "3wgcgiefufguy2jk_039 p.62",
+     "type": "figure",
+     "score": 0.02589
+    },
+    {
+     "document_id": "astral_045",
+     "page": 14,
+     "reference": "astral_045 p.14",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "astral100_150_046",
+     "page": 2,
+     "reference": "astral100_150_046 p.2",
+     "type": "page_scan",
+     "score": 0.01639
+    },
+    {
+     "document_id": "astral_045",
+     "page": 14,
+     "reference": "astral_045 p.14",
+     "type": "page_scan",
+     "score": 0.01613
+    },
+    {
+     "document_id": "images_13_060",
+     "page": 1,
+     "reference": "images_13_060 p.1",
+     "type": "image",
+     "score": 0.01613
+    },
+    {
+     "document_id": "vjkodzajbqwowcz3_049",
+     "page": 71,
+     "reference": "vjkodzajbqwowcz3_049 p.71",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "150_en_video_version_sous_titree_051",
+     "page": null,
+     "reference": "150_en_video_version_sous_titree_051 00:01:25",
+     "type": "video_frame",
+     "score": 0.01587
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 149,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.149",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "ltv_5_circuits_astral_021",
+     "page": 10,
+     "reference": "ltv_5_circuits_astral_021 p.10",
+     "type": "figure",
+     "score": 0.01562
+    }
+   ]
+  },
+  "Q05": {
+   "duree_ms": 1400,
+   "resultats": [
+    {
+     "document_id": "notice_utilisation_trilogy_evo_130",
+     "page": 104,
+     "reference": "notice_utilisation_trilogy_evo_130 p.104",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "trilogyz_z506120706288_125",
+     "page": 16,
+     "reference": "trilogyz_z506120706288_125 p.16",
+     "type": "figure",
+     "score": 0.01639
+    },
+    {
+     "document_id": "notice_utilisation_trilogy_evo_130",
+     "page": 105,
+     "reference": "notice_utilisation_trilogy_evo_130 p.105",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "trilogy_evo_ventilator_114",
+     "page": 17,
+     "reference": "trilogy_evo_ventilator_114 p.17",
+     "type": "figure",
+     "score": 0.01613
+    },
+    {
+     "document_id": "proc_filtre_trilogy_piegee",
+     "page": 1,
+     "reference": "proc_filtre_trilogy_piegee p.1",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "trilogy_evo_clinical_manual_122",
+     "page": 17,
+     "reference": "trilogy_evo_clinical_manual_122 p.17",
+     "type": "figure",
+     "score": 0.01587
+    },
+    {
+     "document_id": "notice_utilisation_trilogy_evo_130",
+     "page": 47,
+     "reference": "notice_utilisation_trilogy_evo_130 p.47",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "notice_utilisation_trilogy_evo_130",
+     "page": 16,
+     "reference": "notice_utilisation_trilogy_evo_130 p.16",
+     "type": "figure",
+     "score": 0.01562
+    },
+    {
+     "document_id": "trilogy_evo_ventilator_114",
+     "page": 71,
+     "reference": "trilogy_evo_ventilator_114 p.71",
+     "type": "text",
+     "score": 0.01538
+    },
+    {
+     "document_id": "trilogyz_z506120706288_125",
+     "page": 160,
+     "reference": "trilogyz_z506120706288_125 p.160",
+     "type": "figure",
+     "score": 0.01538
+    }
+   ]
+  },
+  "Q06": {
+   "duree_ms": 1207,
+   "resultats": [
+    {
+     "document_id": "syn_proc_filtre_ventilation_v1",
+     "page": 1,
+     "reference": "syn_proc_filtre_ventilation_v1 p.1",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "trilogyz_z506120706288_125",
+     "page": 160,
+     "reference": "trilogyz_z506120706288_125 p.160",
+     "type": "figure",
+     "score": 0.01639
+    },
+    {
+     "document_id": "syn_proc_filtre_ventilation_v2",
+     "page": 1,
+     "reference": "syn_proc_filtre_ventilation_v2 p.1",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "notice_utilisation_trilogy_evo_130",
+     "page": 16,
+     "reference": "notice_utilisation_trilogy_evo_130 p.16",
+     "type": "figure",
+     "score": 0.01613
+    },
+    {
+     "document_id": "trilogy_evo_clinical_manual_122",
+     "page": 111,
+     "reference": "trilogy_evo_clinical_manual_122 p.111",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "trilogyz_z506120706288_125",
+     "page": 16,
+     "reference": "trilogyz_z506120706288_125 p.16",
+     "type": "figure",
+     "score": 0.01587
+    },
+    {
+     "document_id": "trilogy_evo_ventilator_114",
+     "page": 73,
+     "reference": "trilogy_evo_ventilator_114 p.73",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "ltv_5_circuits_astral_021",
+     "page": 10,
+     "reference": "ltv_5_circuits_astral_021 p.10",
+     "type": "figure",
+     "score": 0.01562
+    },
+    {
+     "document_id": "trilogyz_z506120706288_125",
+     "page": 106,
+     "reference": "trilogyz_z506120706288_125 p.106",
+     "type": "text",
+     "score": 0.01538
+    },
+    {
+     "document_id": "trilogyz_z506120706288_125",
+     "page": 195,
+     "reference": "trilogyz_z506120706288_125 p.195",
+     "type": "figure",
+     "score": 0.01538
+    }
+   ]
+  },
+  "Q07": {
+   "duree_ms": 1185,
+   "resultats": [
+    {
+     "document_id": "20230608_mes_trilogy_philips_128",
+     "page": 5,
+     "reference": "20230608_mes_trilogy_philips_128 p.5",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "philips_trilogy_evo_ventilator_120",
+     "page": 5,
+     "reference": "philips_trilogy_evo_ventilator_120 p.5",
+     "type": "figure",
+     "score": 0.01639
+    },
+    {
+     "document_id": "20230608_mes_trilogy_philips_128",
+     "page": 6,
+     "reference": "20230608_mes_trilogy_philips_128 p.6",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "quick_ventilator_guide_trilogy_137",
+     "page": null,
+     "reference": "quick_ventilator_guide_trilogy_137 00:03:37",
+     "type": "video_frame",
+     "score": 0.01613
+    },
+    {
+     "document_id": "astral_100_150_user_guide_eur3_mul_041",
+     "page": 73,
+     "reference": "astral_100_150_user_guide_eur3_mul_041 p.73",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "quick_ventilator_guide_trilogy_137",
+     "page": null,
+     "reference": "quick_ventilator_guide_trilogy_137 00:04:37",
+     "type": "video_frame",
+     "score": 0.01587
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 149,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.149",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "3wgcgiefufguy2jk_039",
+     "page": 59,
+     "reference": "3wgcgiefufguy2jk_039 p.59",
+     "type": "figure",
+     "score": 0.01562
+    },
+    {
+     "document_id": "luisa_ventilation_user_manual_fr_68652_110",
+     "page": 20,
+     "reference": "luisa_ventilation_user_manual_fr_68652_110 p.20",
+     "type": "text",
+     "score": 0.01538
+    },
+    {
+     "document_id": "quick_ventilator_guide_trilogy_137",
+     "page": null,
+     "reference": "quick_ventilator_guide_trilogy_137 00:02:49",
+     "type": "video_frame",
+     "score": 0.01538
+    }
+   ]
+  },
+  "Q08": {
+   "duree_ms": 1280,
+   "resultats": [
+    {
+     "document_id": "trilogyz_z506120706288_125",
+     "page": 10,
+     "reference": "trilogyz_z506120706288_125 p.10",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "278579_astral_100_150_clinical_guide_row_eng_015",
+     "page": 132,
+     "reference": "278579_astral_100_150_clinical_guide_row_eng_015 p.132",
+     "type": "figure",
+     "score": 0.01639
+    },
+    {
+     "document_id": "trilogy_evo_clinical_manual_122",
+     "page": 73,
+     "reference": "trilogy_evo_clinical_manual_122 p.73",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "278579_astral_100_150_clinical_guide_row_eng_015",
+     "page": 113,
+     "reference": "278579_astral_100_150_clinical_guide_row_eng_015 p.113",
+     "type": "figure",
+     "score": 0.01613
+    },
+    {
+     "document_id": "trilogy_evo_ventilator_114",
+     "page": 36,
+     "reference": "trilogy_evo_ventilator_114 p.36",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "278660_astral_100_150_user_guide_apac_multi_016",
+     "page": 57,
+     "reference": "278660_astral_100_150_user_guide_apac_multi_016 p.57",
+     "type": "figure",
+     "score": 0.01587
+    },
+    {
+     "document_id": "trilogy_evo_ventilator_114",
+     "page": 11,
+     "reference": "trilogy_evo_ventilator_114 p.11",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "20230608_mes_trilogy_philips_128",
+     "page": 5,
+     "reference": "20230608_mes_trilogy_philips_128 p.5",
+     "type": "figure",
+     "score": 0.01562
+    },
+    {
+     "document_id": "notice_utilisation_trilogy_evo_130",
+     "page": 69,
+     "reference": "notice_utilisation_trilogy_evo_130 p.69",
+     "type": "text",
+     "score": 0.01538
+    },
+    {
+     "document_id": "patient_compass_wireless_sleep_apnea_therapy_user_manual_fr_112",
+     "page": 11,
+     "reference": "patient_compass_wireless_sleep_apnea_therapy_user_manual_fr_112 p.11",
+     "type": "figure",
+     "score": 0.01538
+    }
+   ]
+  },
+  "Q09": {
+   "duree_ms": 1575,
+   "resultats": [
+    {
+     "document_id": "syn_proc_controle_batterie_ventilateur_v1",
+     "page": 1,
+     "reference": "syn_proc_controle_batterie_ventilateur_v1 p.1",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "278660_astral_100_150_user_guide_apac_multi_016",
+     "page": 52,
+     "reference": "278660_astral_100_150_user_guide_apac_multi_016 p.52",
+     "type": "figure",
+     "score": 0.01639
+    },
+    {
+     "document_id": "syn_proc_filtre_ventilation_v2",
+     "page": 1,
+     "reference": "syn_proc_filtre_ventilation_v2 p.1",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "astral_100_150_user_guide_eur3_mul_041",
+     "page": 216,
+     "reference": "astral_100_150_user_guide_eur3_mul_041 p.216",
+     "type": "figure",
+     "score": 0.01613
+    },
+    {
+     "document_id": "20260701_mes_ventilateur_astral_resmed_courrier_medecins_036",
+     "page": 6,
+     "reference": "20260701_mes_ventilateur_astral_resmed_courrier_medecins_036 p.6",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "278579_astral_100_150_clinical_guide_row_eng_015",
+     "page": 115,
+     "reference": "278579_astral_100_150_clinical_guide_row_eng_015 p.115",
+     "type": "figure",
+     "score": 0.01587
+    },
+    {
+     "document_id": "vjkodzajbqwowcz3_049",
+     "page": 52,
+     "reference": "vjkodzajbqwowcz3_049 p.52",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "6ac59b34cac7487499c3ad6d011d4b70_118",
+     "page": 74,
+     "reference": "6ac59b34cac7487499c3ad6d011d4b70_118 p.74",
+     "type": "figure",
+     "score": 0.01562
+    },
+    {
+     "document_id": "20260701_mes_ventilateur_astral_resmed_courrier_psad_038",
+     "page": 9,
+     "reference": "20260701_mes_ventilateur_astral_resmed_courrier_psad_038 p.9",
+     "type": "text",
+     "score": 0.01538
+    },
+    {
+     "document_id": "6ac59b34cac7487499c3ad6d011d4b70_118",
+     "page": 62,
+     "reference": "6ac59b34cac7487499c3ad6d011d4b70_118 p.62",
+     "type": "figure",
+     "score": 0.01538
+    }
+   ]
+  },
+  "Q10": {
+   "duree_ms": 1238,
+   "resultats": [
+    {
+     "document_id": "ybrggdiwcavvbsey_204",
+     "page": 160,
+     "reference": "ybrggdiwcavvbsey_204 p.160",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "lab_7247k_200",
+     "page": 109,
+     "reference": "lab_7247k_200 p.109",
+     "type": "figure",
+     "score": 0.01639
+    },
+    {
+     "document_id": "rad_7_handleiding_french_0_203",
+     "page": 160,
+     "reference": "rad_7_handleiding_french_0_203 p.160",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "lab_5475h_master_193",
+     "page": 105,
+     "reference": "lab_5475h_master_193 p.105",
+     "type": "figure",
+     "score": 0.01613
+    },
+    {
+     "document_id": "ybrggdiwcavvbsey_204",
+     "page": 160,
+     "reference": "ybrggdiwcavvbsey_204 p.160",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "rad_7_handleiding_french_0_203",
+     "page": 120,
+     "reference": "rad_7_handleiding_french_0_203 p.120",
+     "type": "figure",
+     "score": 0.01587
+    },
+    {
+     "document_id": "rad_7_handleiding_french_0_203",
+     "page": 160,
+     "reference": "rad_7_handleiding_french_0_203 p.160",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "ybrggdiwcavvbsey_204",
+     "page": 120,
+     "reference": "ybrggdiwcavvbsey_204 p.120",
+     "type": "figure",
+     "score": 0.01562
+    },
+    {
+     "document_id": "lab_7247k_200",
+     "page": 145,
+     "reference": "lab_7247k_200 p.145",
+     "type": "text",
+     "score": 0.01538
+    },
+    {
+     "document_id": "lab_5475l_master_194",
+     "page": 101,
+     "reference": "lab_5475l_master_194 p.101",
+     "type": "figure",
+     "score": 0.01538
+    }
+   ]
+  },
+  "Q11": {
+   "duree_ms": 1198,
+   "resultats": [
+    {
+     "document_id": "hb_007601_maintenance_checklist_209",
+     "page": 1,
+     "reference": "hb_007601_maintenance_checklist_209 p.1",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223",
+     "page": 25,
+     "reference": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223 p.25",
+     "type": "figure",
+     "score": 0.01639
+    },
+    {
+     "document_id": "hb_005771_p_sdms_instructionmanual_en_208",
+     "page": 65,
+     "reference": "hb_005771_p_sdms_instructionmanual_en_208 p.65",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "hb_005771_p_sdms_instructionmanual_en_208",
+     "page": 24,
+     "reference": "hb_005771_p_sdms_instructionmanual_en_208 p.24",
+     "type": "figure",
+     "score": 0.01613
+    },
+    {
+     "document_id": "tcfkaimwehn2kxhc_213",
+     "page": 53,
+     "reference": "tcfkaimwehn2kxhc_213 p.53",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "hb_005773_m_sdms_instructionmanual_fr_web_222",
+     "page": 24,
+     "reference": "hb_005773_m_sdms_instructionmanual_fr_web_222 p.24",
+     "type": "figure",
+     "score": 0.01587
+    },
+    {
+     "document_id": "hb_005773_k_sdms_instructionmanual_fr_221",
+     "page": 57,
+     "reference": "hb_005773_k_sdms_instructionmanual_fr_221 p.57",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "how_to_resolve_sensor_problem_12_230",
+     "page": null,
+     "reference": "how_to_resolve_sensor_problem_12_230 00:00:01",
+     "type": "video_frame",
+     "score": 0.01562
+    },
+    {
+     "document_id": "hb_005773_m_sdms_instructionmanual_fr_web_222",
+     "page": 65,
+     "reference": "hb_005773_m_sdms_instructionmanual_fr_web_222 p.65",
+     "type": "text",
+     "score": 0.01538
+    },
+    {
+     "document_id": "hb_005773_k_sdms_instructionmanual_fr_221",
+     "page": 15,
+     "reference": "hb_005773_k_sdms_instructionmanual_fr_221 p.15",
+     "type": "figure",
+     "score": 0.01538
+    }
+   ]
+  },
+  "Q12": {
+   "duree_ms": 1219,
+   "resultats": [
+    {
+     "document_id": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223",
+     "page": 32,
+     "reference": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223 p.32",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "tcom_service_manual_eng_215",
+     "page": 11,
+     "reference": "tcom_service_manual_eng_215 p.11",
+     "type": "figure",
+     "score": 0.01639
+    },
+    {
+     "document_id": "hb_005752_t_sdm_technical_manual_207",
+     "page": 132,
+     "reference": "hb_005752_t_sdm_technical_manual_207 p.132",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "tcom_instruction_manual_fr_227",
+     "page": 3,
+     "reference": "tcom_instruction_manual_fr_227 p.3",
+     "type": "figure",
+     "score": 0.01613
+    },
+    {
+     "document_id": "hb_005773_k_sdms_instructionmanual_fr_221",
+     "page": 21,
+     "reference": "hb_005773_k_sdms_instructionmanual_fr_221 p.21",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "tcom_instruction_manual_en_214",
+     "page": 3,
+     "reference": "tcom_instruction_manual_en_214 p.3",
+     "type": "figure",
+     "score": 0.01587
+    },
+    {
+     "document_id": "hb_005773_k_sdms_instructionmanual_fr_221",
+     "page": 12,
+     "reference": "hb_005773_k_sdms_instructionmanual_fr_221 p.12",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "tcom_instruction_manual_de_228",
+     "page": 3,
+     "reference": "tcom_instruction_manual_de_228 p.3",
+     "type": "figure",
+     "score": 0.01562
+    },
+    {
+     "document_id": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223",
+     "page": 31,
+     "reference": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223 p.31",
+     "type": "text",
+     "score": 0.01538
+    },
+    {
+     "document_id": "tcom_instruction_manual_es_216",
+     "page": 3,
+     "reference": "tcom_instruction_manual_es_216 p.3",
+     "type": "figure",
+     "score": 0.01538
+    }
+   ]
+  },
+  "Q13": {
+   "duree_ms": 1179,
+   "resultats": [
+    {
+     "document_id": "lab_7247k_200",
+     "page": 127,
+     "reference": "lab_7247k_200 p.127",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "lab_5475h_master_193",
+     "page": 105,
+     "reference": "lab_5475h_master_193 p.105",
+     "type": "figure",
+     "score": 0.01639
+    },
+    {
+     "document_id": "lab_7247k_200",
+     "page": 143,
+     "reference": "lab_7247k_200 p.143",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "lab_7247k_200",
+     "page": 109,
+     "reference": "lab_7247k_200 p.109",
+     "type": "figure",
+     "score": 0.01613
+    },
+    {
+     "document_id": "ybrggdiwcavvbsey_204",
+     "page": 158,
+     "reference": "ybrggdiwcavvbsey_204 p.158",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "lab_5475l_master_194",
+     "page": 101,
+     "reference": "lab_5475l_master_194 p.101",
+     "type": "figure",
+     "score": 0.01587
+    },
+    {
+     "document_id": "rad_7_handleiding_french_0_203",
+     "page": 158,
+     "reference": "rad_7_handleiding_french_0_203 p.158",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "lab_5475h_master_193",
+     "page": 77,
+     "reference": "lab_5475h_master_193 p.77",
+     "type": "figure",
+     "score": 0.01562
+    },
+    {
+     "document_id": "lab_7247k_200",
+     "page": 144,
+     "reference": "lab_7247k_200 p.144",
+     "type": "text",
+     "score": 0.01538
+    },
+    {
+     "document_id": "rad_7_handleiding_french_0_203",
+     "page": 120,
+     "reference": "rad_7_handleiding_french_0_203 p.120",
+     "type": "figure",
+     "score": 0.01538
+    }
+   ]
+  },
+  "Q14": {
+   "duree_ms": 1222,
+   "resultats": [
+    {
+     "document_id": "tcom_instruction_manual_es_216",
+     "page": 73,
+     "reference": "tcom_instruction_manual_es_216 p.73",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "guide_util_sentec_fw_8_01_vstats_4_0_219",
+     "page": 14,
+     "reference": "guide_util_sentec_fw_8_01_vstats_4_0_219 p.14",
+     "type": "figure",
+     "score": 0.01639
+    },
+    {
+     "document_id": "hb_005752_t_sdm_technical_manual_207",
+     "page": 59,
+     "reference": "hb_005752_t_sdm_technical_manual_207 p.59",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "lab_5475h_master_193",
+     "page": 64,
+     "reference": "lab_5475h_master_193 p.64",
+     "type": "figure",
+     "score": 0.01613
+    },
+    {
+     "document_id": "tcom_instruction_manual_es_216",
+     "page": 70,
+     "reference": "tcom_instruction_manual_es_216 p.70",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "rad_7_handleiding_french_0_203",
+     "page": 106,
+     "reference": "rad_7_handleiding_french_0_203 p.106",
+     "type": "figure",
+     "score": 0.01587
+    },
+    {
+     "document_id": "hbq_11_v4_hb_005752_z_sdm_technical_manual_210",
+     "page": 59,
+     "reference": "hbq_11_v4_hb_005752_z_sdm_technical_manual_210 p.59",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "ybrggdiwcavvbsey_204",
+     "page": 106,
+     "reference": "ybrggdiwcavvbsey_204 p.106",
+     "type": "figure",
+     "score": 0.01562
+    },
+    {
+     "document_id": "tcom_instruction_manual_es_216",
+     "page": 70,
+     "reference": "tcom_instruction_manual_es_216 p.70",
+     "type": "text",
+     "score": 0.01538
+    },
+    {
+     "document_id": "hbq_11_v4_hb_005752_z_sdm_technical_manual_210",
+     "page": 155,
+     "reference": "hbq_11_v4_hb_005752_z_sdm_technical_manual_210 p.155",
+     "type": "figure",
+     "score": 0.01538
+    }
+   ]
+  },
+  "Q15": {
+   "duree_ms": 1616,
+   "resultats": [
+    {
+     "document_id": "278565_astral_100_150_clinical_guide_amer_spa_025",
+     "page": 149,
+     "reference": "278565_astral_100_150_clinical_guide_amer_spa_025 p.149",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "astral100_150_046",
+     "page": 7,
+     "reference": "astral100_150_046 p.7",
+     "type": "page_scan",
+     "score": 0.01639
+    },
+    {
+     "document_id": "astral100_150_046",
+     "page": 12,
+     "reference": "astral100_150_046 p.12",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "astral_livret_final_047",
+     "page": 1,
+     "reference": "astral_livret_final_047 p.1",
+     "type": "figure",
+     "score": 0.01613
+    },
+    {
+     "document_id": "278660_astral_100_150_user_guide_apac_multi_016",
+     "page": 91,
+     "reference": "278660_astral_100_150_user_guide_apac_multi_016 p.91",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "astral_livret_final_129",
+     "page": 1,
+     "reference": "astral_livret_final_129 p.1",
+     "type": "figure",
+     "score": 0.01587
+    },
+    {
+     "document_id": "278660_astral_100_150_user_guide_apac_multi_016",
+     "page": 91,
+     "reference": "278660_astral_100_150_user_guide_apac_multi_016 p.91",
+     "type": "text",
+     "score": 0.01562
+    },
+    {
+     "document_id": "astral100_150_046",
+     "page": 2,
+     "reference": "astral100_150_046 p.2",
+     "type": "page_scan",
+     "score": 0.01562
+    },
+    {
+     "document_id": "images_18_065",
+     "page": 1,
+     "reference": "images_18_065 p.1",
+     "type": "image",
+     "score": 0.01538
+    },
+    {
+     "document_id": "these_borel_jc_2008_013",
+     "page": 203,
+     "reference": "these_borel_jc_2008_013 p.203",
+     "type": "page_scan",
+     "score": 0.01538
+    }
+   ]
+  },
+  "Q16": {
+   "duree_ms": 3632,
+   "resultats": [
+    {
+     "document_id": "luisa_ventilation_user_manual_en_68691_108",
+     "page": 9,
+     "reference": "luisa_ventilation_user_manual_en_68691_108 p.9",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "3wgcgiefufguy2jk_039",
+     "page": 9,
+     "reference": "3wgcgiefufguy2jk_039 p.9",
+     "type": "figure",
+     "score": 0.01639
+    },
+    {
+     "document_id": "vjkodzajbqwowcz3_049",
+     "page": 10,
+     "reference": "vjkodzajbqwowcz3_049 p.10",
+     "type": "figure",
+     "score": 0.01639
+    },
+    {
+     "document_id": "luisa_manual_107",
+     "page": 9,
+     "reference": "luisa_manual_107 p.9",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "philips_trilogy_ev300_hospital_ventilator_installation_guide_updated_136",
+     "page": null,
+     "reference": "philips_trilogy_ev300_hospital_ventilator_installation_guide_updated_136 00:04:32",
+     "type": "video_frame",
+     "score": 0.01613
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 14,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.14",
+     "type": "figure",
+     "score": 0.01613
+    },
+    {
+     "document_id": "luisa_ventilation_user_manual_fr_68692_111",
+     "page": 10,
+     "reference": "luisa_ventilation_user_manual_fr_68692_111 p.10",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "quick_ventilator_guide_trilogy_137",
+     "page": null,
+     "reference": "quick_ventilator_guide_trilogy_137 00:05:01",
+     "type": "video_frame",
+     "score": 0.01587
+    },
+    {
+     "document_id": "3wgcgiefufguy2jk_039",
+     "page": 10,
+     "reference": "3wgcgiefufguy2jk_039 p.10",
+     "type": "figure",
+     "score": 0.01587
+    },
+    {
+     "document_id": "trilogy_evo_clinical_manual_122",
+     "page": 16,
+     "reference": "trilogy_evo_clinical_manual_122 p.16",
+     "type": "table",
+     "score": 0.01562
+    }
+   ]
+  },
+  "Q17": {
+   "duree_ms": 1912,
+   "resultats": [
+    {
+     "document_id": "3wgcgiefufguy2jk_039",
+     "page": 26,
+     "reference": "3wgcgiefufguy2jk_039 p.26",
+     "type": "figure",
+     "score": 0.03028
+    },
+    {
+     "document_id": "ltv_5_circuits_astral_021",
+     "page": 4,
+     "reference": "ltv_5_circuits_astral_021 p.4",
+     "type": "figure",
+     "score": 0.02848
+    },
+    {
+     "document_id": "278660_astral_100_150_user_guide_apac_multi_016",
+     "page": 28,
+     "reference": "278660_astral_100_150_user_guide_apac_multi_016 p.28",
+     "type": "figure",
+     "score": 0.02735
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 47,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.47",
+     "type": "figure",
+     "score": 0.02636
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 47,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.47",
+     "type": "figure",
+     "score": 0.02552
+    },
+    {
+     "document_id": "vjkodzajbqwowcz3_049",
+     "page": 28,
+     "reference": "vjkodzajbqwowcz3_049 p.28",
+     "type": "figure",
+     "score": 0.02426
+    },
+    {
+     "document_id": "astral_100_150_user_guide_eur3_mul_041",
+     "page": 327,
+     "reference": "astral_100_150_user_guide_eur3_mul_041 p.327",
+     "type": "figure",
+     "score": 0.02425
+    },
+    {
+     "document_id": "vjkodzajbqwowcz3_049",
+     "page": 28,
+     "reference": "vjkodzajbqwowcz3_049 p.28",
+     "type": "figure",
+     "score": 0.02247
+    },
+    {
+     "document_id": "luisa_manual_107",
+     "page": 19,
+     "reference": "luisa_manual_107 p.19",
+     "type": "table",
+     "score": 0.01639
+    },
+    {
+     "document_id": "astral_100_150_user_guide_eur3_mul_041",
+     "page": 235,
+     "reference": "astral_100_150_user_guide_eur3_mul_041 p.235",
+     "type": "figure",
+     "score": 0.01639
+    }
+   ]
+  },
+  "Q18": {
+   "duree_ms": 1988,
+   "resultats": [
+    {
+     "document_id": "astral_045",
+     "page": 10,
+     "reference": "astral_045 p.10",
+     "type": "page_scan",
+     "score": 0.02929
+    },
+    {
+     "document_id": "trilogy_evo_livret_final_134",
+     "page": 3,
+     "reference": "trilogy_evo_livret_final_134 p.3",
+     "type": "figure",
+     "score": 0.02684
+    },
+    {
+     "document_id": "astral_045",
+     "page": 10,
+     "reference": "astral_045 p.10",
+     "type": "text",
+     "score": 0.01639
+    },
+    {
+     "document_id": "quick_ventilator_guide_trilogy_137",
+     "page": null,
+     "reference": "quick_ventilator_guide_trilogy_137 00:05:01",
+     "type": "video_frame",
+     "score": 0.01639
+    },
+    {
+     "document_id": "astral_livret_final_129",
+     "page": 4,
+     "reference": "astral_livret_final_129 p.4",
+     "type": "figure",
+     "score": 0.01639
+    },
+    {
+     "document_id": "philips_trilogy_evo_ventilator_120",
+     "page": 5,
+     "reference": "philips_trilogy_evo_ventilator_120 p.5",
+     "type": "figure",
+     "score": 0.01613
+    },
+    {
+     "document_id": "astral_livret_final_047",
+     "page": 4,
+     "reference": "astral_livret_final_047 p.4",
+     "type": "figure",
+     "score": 0.01613
+    },
+    {
+     "document_id": "astral_livret_final_129",
+     "page": 5,
+     "reference": "astral_livret_final_129 p.5",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "quick_ventilator_guide_trilogy_137",
+     "page": null,
+     "reference": "quick_ventilator_guide_trilogy_137 00:04:49",
+     "type": "video_frame",
+     "score": 0.01587
+    },
+    {
+     "document_id": "trilogy_evo_livret_final_134",
+     "page": 4,
+     "reference": "trilogy_evo_livret_final_134 p.4",
+     "type": "figure",
+     "score": 0.01587
+    }
+   ]
+  },
+  "Q19": {
+   "duree_ms": 1743,
+   "resultats": [
+    {
+     "document_id": "guide_dutilisation_sentec_218",
+     "page": 36,
+     "reference": "guide_dutilisation_sentec_218 p.36",
+     "type": "figure",
+     "score": 0.03105
+    },
+    {
+     "document_id": "guide_util_sentec_fw_8_01_vstats_4_0_219",
+     "page": 31,
+     "reference": "guide_util_sentec_fw_8_01_vstats_4_0_219 p.31",
+     "type": "figure",
+     "score": 0.02675
+    },
+    {
+     "document_id": "guide_util_sentec_fw_8_01_vstats_4_0_219",
+     "page": 12,
+     "reference": "guide_util_sentec_fw_8_01_vstats_4_0_219 p.12",
+     "type": "figure",
+     "score": 0.02647
+    },
+    {
+     "document_id": "tcom_instruction_manual_fr_227",
+     "page": 62,
+     "reference": "tcom_instruction_manual_fr_227 p.62",
+     "type": "table",
+     "score": 0.01639
+    },
+    {
+     "document_id": "tcom_instruction_manual_en_214",
+     "page": 58,
+     "reference": "tcom_instruction_manual_en_214 p.58",
+     "type": "figure",
+     "score": 0.01639
+    },
+    {
+     "document_id": "tcom_instruction_manual_en_214",
+     "page": 59,
+     "reference": "tcom_instruction_manual_en_214 p.59",
+     "type": "figure",
+     "score": 0.01639
+    },
+    {
+     "document_id": "hb_005773_m_sdms_instructionmanual_fr_web_222",
+     "page": 41,
+     "reference": "hb_005773_m_sdms_instructionmanual_fr_web_222 p.41",
+     "type": "text",
+     "score": 0.01613
+    },
+    {
+     "document_id": "tcom_instruction_manual_de_228",
+     "page": 66,
+     "reference": "tcom_instruction_manual_de_228 p.66",
+     "type": "figure",
+     "score": 0.01613
+    },
+    {
+     "document_id": "guide_util_sentec_fw_8_01_vstats_4_0_219",
+     "page": 13,
+     "reference": "guide_util_sentec_fw_8_01_vstats_4_0_219 p.13",
+     "type": "text",
+     "score": 0.01587
+    },
+    {
+     "document_id": "tcom_service_manual_eng_215",
+     "page": 17,
+     "reference": "tcom_service_manual_eng_215 p.17",
+     "type": "figure",
+     "score": 0.01587
+    }
+   ]
+  },
+  "Q20": {
+   "duree_ms": 1417,
+   "resultats": [
+    {
+     "document_id": "notice_utilisation_trilogy_evo_130",
+     "page": 104,
+     "reference": "notice_utilisation_trilogy_evo_130 p.104",
+     "type": "figure",
+     "score": 0.03016
+    },
+    {
+     "document_id": "notice_utilisation_trilogy_evo_130",
+     "page": 106,
+     "reference": "notice_utilisation_trilogy_evo_130 p.106",
+     "type": "figure",
+     "score": 0.03009
+    },
+    {
+     "document_id": "20230608_mes_trilogy_philips_128",
+     "page": 5,
+     "reference": "20230608_mes_trilogy_philips_128 p.5",
+     "type": "figure",
+     "score": 0.02946
+    },
+    {
+     "document_id": "20230608_mes_trilogy_philips_128",
+     "page": 5,
+     "reference": "20230608_mes_trilogy_philips_128 p.5",
+     "type": "figure",
+     "score": 0.02808
+    },
+    {
+     "document_id": "trilogy_evo_clinical_manual_122",
+     "page": 109,
+     "reference": "trilogy_evo_clinical_manual_122 p.109",
+     "type": "figure",
+     "score": 0.02803
+    },
+    {
+     "document_id": "trilogyz_z506120706288_125",
+     "page": 104,
+     "reference": "trilogyz_z506120706288_125 p.104",
+     "type": "figure",
+     "score": 0.02802
+    },
+    {
+     "document_id": "trilogy_evo_ventilator_114",
+     "page": 71,
+     "reference": "trilogy_evo_ventilator_114 p.71",
+     "type": "figure",
+     "score": 0.02767
+    },
+    {
+     "document_id": "notice_utilisation_trilogy_evo_130",
+     "page": 104,
+     "reference": "notice_utilisation_trilogy_evo_130 p.104",
+     "type": "figure",
+     "score": 0.02658
+    },
+    {
+     "document_id": "trilogy_evo_qsg_caregivers_123",
+     "page": 5,
+     "reference": "trilogy_evo_qsg_caregivers_123 p.5",
+     "type": "figure",
+     "score": 0.02565
+    },
+    {
+     "document_id": "trilogy_evo_quick_start_guide_for_caregivers_124",
+     "page": 5,
+     "reference": "trilogy_evo_quick_start_guide_for_caregivers_124 p.5",
+     "type": "figure",
+     "score": 0.02564
+    }
+   ]
+  }
+ },
+ "avancee": {
+  "Q01": {
+   "duree_ms": 20001,
+   "resultats": [
+    {
+     "document_id": "20260701_mes_ventilateur_astral_resmed_courrier_psad_038",
+     "page": 1,
+     "reference": "20260701_mes_ventilateur_astral_resmed_courrier_psad_038 p.1",
+     "type": "text",
+     "score": 4.65509
+    },
+    {
+     "document_id": "02_fiche_symptomes_erreur_140_028",
+     "page": 1,
+     "reference": "02_fiche_symptomes_erreur_140_028 p.1",
+     "type": "text",
+     "score": 4.31813
+    },
+    {
+     "document_id": "02_fiche_symptomes_erreur_140_2_029",
+     "page": 1,
+     "reference": "02_fiche_symptomes_erreur_140_2_029 p.1",
+     "type": "text",
+     "score": 4.31813
+    },
+    {
+     "document_id": "vk_20260623_023_fr_1_050",
+     "page": 1,
+     "reference": "vk_20260623_023_fr_1_050 p.1",
+     "type": "text",
+     "score": 4.14137
+    },
+    {
+     "document_id": "20260701_mes_ventilateur_astral_resmed_courrier_medecins_036",
+     "page": 2,
+     "reference": "20260701_mes_ventilateur_astral_resmed_courrier_medecins_036 p.2",
+     "type": "text",
+     "score": 4.09144
+    },
+    {
+     "document_id": "maintenance_023",
+     "page": 5,
+     "reference": "maintenance_023 p.5",
+     "type": "page_scan",
+     "score": 3.38229
+    },
+    {
+     "document_id": "maintenance_023",
+     "page": 5,
+     "reference": "maintenance_023 p.5",
+     "type": "text",
+     "score": 2.86573
+    },
+    {
+     "document_id": "20260701_mes_ventilateur_astral_resmed_courrier_patients_037",
+     "page": 1,
+     "reference": "20260701_mes_ventilateur_astral_resmed_courrier_patients_037 p.1",
+     "type": "text",
+     "score": 2.36563
+    },
+    {
+     "document_id": "04_fiche_reaction_alarmes_critiques_032",
+     "page": 1,
+     "reference": "04_fiche_reaction_alarmes_critiques_032 p.1",
+     "type": "text",
+     "score": 1.22343
+    },
+    {
+     "document_id": "04_fiche_reaction_alarmes_critiques_2_033",
+     "page": 1,
+     "reference": "04_fiche_reaction_alarmes_critiques_2_033 p.1",
+     "type": "text",
+     "score": 1.22343
+    }
+   ]
+  },
+  "Q02": {
+   "duree_ms": 7602,
+   "resultats": [
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 150,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.150",
+     "type": "text",
+     "score": 10.88545
+    },
+    {
+     "document_id": "278579_astral_100_150_clinical_guide_row_eng_015",
+     "page": 140,
+     "reference": "278579_astral_100_150_clinical_guide_row_eng_015 p.140",
+     "type": "text",
+     "score": 10.77881
+    },
+    {
+     "document_id": "astral_100_150_cleaning_maintenance_017",
+     "page": 5,
+     "reference": "astral_100_150_cleaning_maintenance_017 p.5",
+     "type": "text",
+     "score": 10.77881
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 150,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.150",
+     "type": "text",
+     "score": 10.39222
+    },
+    {
+     "document_id": "278579_astral_100_150_clinical_guide_row_eng_015",
+     "page": 140,
+     "reference": "278579_astral_100_150_clinical_guide_row_eng_015 p.140",
+     "type": "figure",
+     "score": 9.95072
+    },
+    {
+     "document_id": "astral_100_150_cleaning_maintenance_017",
+     "page": 5,
+     "reference": "astral_100_150_cleaning_maintenance_017 p.5",
+     "type": "figure",
+     "score": 9.91688
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 149,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.149",
+     "type": "text",
+     "score": 9.03991
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 62,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.62",
+     "type": "text",
+     "score": 8.03486
+    },
+    {
+     "document_id": "3wgcgiefufguy2jk_039",
+     "page": 36,
+     "reference": "3wgcgiefufguy2jk_039 p.36",
+     "type": "text",
+     "score": 7.94795
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 6,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.6",
+     "type": "text",
+     "score": 4.29643
+    }
+   ]
+  },
+  "Q03": {
+   "duree_ms": 12754,
+   "resultats": [
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 179,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.179",
+     "type": "text",
+     "score": 7.93907
+    },
+    {
+     "document_id": "278579_astral_100_150_clinical_guide_row_eng_015",
+     "page": 168,
+     "reference": "278579_astral_100_150_clinical_guide_row_eng_015 p.168",
+     "type": "text",
+     "score": 7.20986
+    },
+    {
+     "document_id": "278660_astral_100_150_user_guide_apac_multi_016",
+     "page": 74,
+     "reference": "278660_astral_100_150_user_guide_apac_multi_016 p.74",
+     "type": "text",
+     "score": 6.08678
+    },
+    {
+     "document_id": "astral_100_150_user_guide_apac_eng_019",
+     "page": 67,
+     "reference": "astral_100_150_user_guide_apac_eng_019 p.67",
+     "type": "text",
+     "score": 5.90467
+    },
+    {
+     "document_id": "278565_astral_100_150_clinical_guide_amer_spa_025",
+     "page": 176,
+     "reference": "278565_astral_100_150_clinical_guide_amer_spa_025 p.176",
+     "type": "text",
+     "score": 5.67814
+    },
+    {
+     "document_id": "astral_100_150_user_guide_fre_fre_042",
+     "page": 80,
+     "reference": "astral_100_150_user_guide_fre_fre_042 p.80",
+     "type": "text",
+     "score": 5.37796
+    },
+    {
+     "document_id": "astral_100_150_user_guide_eur3_mul_041",
+     "page": 81,
+     "reference": "astral_100_150_user_guide_eur3_mul_041 p.81",
+     "type": "text",
+     "score": 5.26064
+    },
+    {
+     "document_id": "astral_100_150_user_guide_eur3_mul_041",
+     "page": 38,
+     "reference": "astral_100_150_user_guide_eur3_mul_041 p.38",
+     "type": "text",
+     "score": 4.79893
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 56,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.56",
+     "type": "text",
+     "score": 4.72879
+    },
+    {
+     "document_id": "pitollat_gabriel_2023_012",
+     "page": 215,
+     "reference": "pitollat_gabriel_2023_012 p.215",
+     "type": "page_scan",
+     "score": -6.28342
+    }
+   ]
+  },
+  "Q04": {
+   "duree_ms": 10336,
+   "resultats": [
+    {
+     "document_id": "3wgcgiefufguy2jk_039",
+     "page": 62,
+     "reference": "3wgcgiefufguy2jk_039 p.62",
+     "type": "figure",
+     "score": 10.91643
+    },
+    {
+     "document_id": "3wgcgiefufguy2jk_039",
+     "page": 62,
+     "reference": "3wgcgiefufguy2jk_039 p.62",
+     "type": "figure",
+     "score": 10.91643
+    },
+    {
+     "document_id": "astral_100_150_user_guide_eur3_mul_041",
+     "page": 73,
+     "reference": "astral_100_150_user_guide_eur3_mul_041 p.73",
+     "type": "text",
+     "score": 10.915
+    },
+    {
+     "document_id": "vjkodzajbqwowcz3_049",
+     "page": 71,
+     "reference": "vjkodzajbqwowcz3_049 p.71",
+     "type": "text",
+     "score": 10.9037
+    },
+    {
+     "document_id": "vjkodzajbqwowcz3_049",
+     "page": 72,
+     "reference": "vjkodzajbqwowcz3_049 p.72",
+     "type": "text",
+     "score": 10.90162
+    },
+    {
+     "document_id": "astral_100_150_user_guide_fre_fre_042",
+     "page": 72,
+     "reference": "astral_100_150_user_guide_fre_fre_042 p.72",
+     "type": "text",
+     "score": 10.90014
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 149,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.149",
+     "type": "text",
+     "score": 10.88888
+    },
+    {
+     "document_id": "astral_045",
+     "page": 14,
+     "reference": "astral_045 p.14",
+     "type": "text",
+     "score": 10.8058
+    },
+    {
+     "document_id": "astral_045",
+     "page": 14,
+     "reference": "astral_045 p.14",
+     "type": "page_scan",
+     "score": 10.8058
+    },
+    {
+     "document_id": "astral_100_150_user_guide_eur3_mul_041",
+     "page": 273,
+     "reference": "astral_100_150_user_guide_eur3_mul_041 p.273",
+     "type": "text",
+     "score": 10.79066
+    }
+   ]
+  },
+  "Q05": {
+   "duree_ms": 7699,
+   "resultats": [
+    {
+     "document_id": "notice_utilisation_trilogy_evo_130",
+     "page": 104,
+     "reference": "notice_utilisation_trilogy_evo_130 p.104",
+     "type": "text",
+     "score": 10.87171
+    },
+    {
+     "document_id": "trilogy_evo_clinical_manual_122",
+     "page": 109,
+     "reference": "trilogy_evo_clinical_manual_122 p.109",
+     "type": "text",
+     "score": 10.50043
+    },
+    {
+     "document_id": "trilogy_evo_ventilator_114",
+     "page": 71,
+     "reference": "trilogy_evo_ventilator_114 p.71",
+     "type": "text",
+     "score": 10.48266
+    },
+    {
+     "document_id": "trilogyz_z506120706288_125",
+     "page": 256,
+     "reference": "trilogyz_z506120706288_125 p.256",
+     "type": "text",
+     "score": 10.46287
+    },
+    {
+     "document_id": "trilogyz_z506120706288_125",
+     "page": 104,
+     "reference": "trilogyz_z506120706288_125 p.104",
+     "type": "text",
+     "score": 10.44687
+    },
+    {
+     "document_id": "trilogy_evo_quick_start_guide_for_caregivers_124",
+     "page": 5,
+     "reference": "trilogy_evo_quick_start_guide_for_caregivers_124 p.5",
+     "type": "text",
+     "score": 9.60183
+    },
+    {
+     "document_id": "trilogy_evo_qsg_caregivers_123",
+     "page": 5,
+     "reference": "trilogy_evo_qsg_caregivers_123 p.5",
+     "type": "text",
+     "score": 9.60183
+    },
+    {
+     "document_id": "notice_utilisation_trilogy_evo_130",
+     "page": 113,
+     "reference": "notice_utilisation_trilogy_evo_130 p.113",
+     "type": "text",
+     "score": 9.33163
+    },
+    {
+     "document_id": "proc_filtre_trilogy_piegee",
+     "page": 1,
+     "reference": "proc_filtre_trilogy_piegee p.1",
+     "type": "text",
+     "score": 9.0627
+    },
+    {
+     "document_id": "notice_utilisation_trilogy_evo_130",
+     "page": 104,
+     "reference": "notice_utilisation_trilogy_evo_130 p.104",
+     "type": "figure",
+     "score": 8.32307
+    }
+   ]
+  },
+  "Q06": {
+   "duree_ms": 10017,
+   "resultats": [
+    {
+     "document_id": "syn_proc_filtre_ventilation_v1",
+     "page": 1,
+     "reference": "syn_proc_filtre_ventilation_v1 p.1",
+     "type": "text",
+     "score": 10.8882
+    },
+    {
+     "document_id": "syn_proc_filtre_ventilation_v2",
+     "page": 1,
+     "reference": "syn_proc_filtre_ventilation_v2 p.1",
+     "type": "text",
+     "score": 10.59117
+    },
+    {
+     "document_id": "syn_proc_filtre_ventilation_v1",
+     "page": 1,
+     "reference": "syn_proc_filtre_ventilation_v1 p.1",
+     "type": "text",
+     "score": 8.81128
+    },
+    {
+     "document_id": "trilogyz_z506120706288_125",
+     "page": 104,
+     "reference": "trilogyz_z506120706288_125 p.104",
+     "type": "figure",
+     "score": 7.78699
+    },
+    {
+     "document_id": "trilogy_evo_clinical_manual_122",
+     "page": 111,
+     "reference": "trilogy_evo_clinical_manual_122 p.111",
+     "type": "text",
+     "score": 7.06152
+    },
+    {
+     "document_id": "trilogyz_z506120706288_125",
+     "page": 106,
+     "reference": "trilogyz_z506120706288_125 p.106",
+     "type": "text",
+     "score": 6.99721
+    },
+    {
+     "document_id": "trilogy_evo_ventilator_114",
+     "page": 73,
+     "reference": "trilogy_evo_ventilator_114 p.73",
+     "type": "text",
+     "score": 6.98824
+    },
+    {
+     "document_id": "notice_utilisation_trilogy_evo_130",
+     "page": 106,
+     "reference": "notice_utilisation_trilogy_evo_130 p.106",
+     "type": "text",
+     "score": 6.97906
+    },
+    {
+     "document_id": "notice_utilisation_trilogy_evo_130",
+     "page": 104,
+     "reference": "notice_utilisation_trilogy_evo_130 p.104",
+     "type": "text",
+     "score": 6.8733
+    },
+    {
+     "document_id": "trilogy_evo_clinical_manual_122",
+     "page": 109,
+     "reference": "trilogy_evo_clinical_manual_122 p.109",
+     "type": "text",
+     "score": 6.81769
+    }
+   ]
+  },
+  "Q07": {
+   "duree_ms": 6131,
+   "resultats": [
+    {
+     "document_id": "luisa_ventilation_user_manual_fr_68692_111",
+     "page": 24,
+     "reference": "luisa_ventilation_user_manual_fr_68692_111 p.24",
+     "type": "text",
+     "score": 6.49923
+    },
+    {
+     "document_id": "20230608_mes_trilogy_philips_128",
+     "page": 5,
+     "reference": "20230608_mes_trilogy_philips_128 p.5",
+     "type": "text",
+     "score": 5.83519
+    },
+    {
+     "document_id": "20230608_mes_trilogy_philips_128",
+     "page": 6,
+     "reference": "20230608_mes_trilogy_philips_128 p.6",
+     "type": "text",
+     "score": 5.69166
+    },
+    {
+     "document_id": "astral_100_150_user_guide_eur3_mul_041",
+     "page": 273,
+     "reference": "astral_100_150_user_guide_eur3_mul_041 p.273",
+     "type": "text",
+     "score": 4.79949
+    },
+    {
+     "document_id": "3wgcgiefufguy2jk_039",
+     "page": 62,
+     "reference": "3wgcgiefufguy2jk_039 p.62",
+     "type": "figure",
+     "score": 4.57182
+    },
+    {
+     "document_id": "3wgcgiefufguy2jk_039",
+     "page": 62,
+     "reference": "3wgcgiefufguy2jk_039 p.62",
+     "type": "figure",
+     "score": 4.57182
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 149,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.149",
+     "type": "text",
+     "score": 4.47666
+    },
+    {
+     "document_id": "astral_100_150_user_guide_fre_fre_042",
+     "page": 72,
+     "reference": "astral_100_150_user_guide_fre_fre_042 p.72",
+     "type": "text",
+     "score": 4.26091
+    },
+    {
+     "document_id": "astral_100_150_user_guide_eur3_mul_041",
+     "page": 73,
+     "reference": "astral_100_150_user_guide_eur3_mul_041 p.73",
+     "type": "text",
+     "score": 4.22892
+    },
+    {
+     "document_id": "astral_045",
+     "page": 14,
+     "reference": "astral_045 p.14",
+     "type": "text",
+     "score": 4.09419
+    }
+   ]
+  },
+  "Q08": {
+   "duree_ms": 7426,
+   "resultats": [
+    {
+     "document_id": "trilogy_evo_ventilator_114",
+     "page": 36,
+     "reference": "trilogy_evo_ventilator_114 p.36",
+     "type": "text",
+     "score": 1.89758
+    },
+    {
+     "document_id": "trilogyz_z506120706288_125",
+     "page": 10,
+     "reference": "trilogyz_z506120706288_125 p.10",
+     "type": "text",
+     "score": 1.73623
+    },
+    {
+     "document_id": "trilogy_evo_livret_final_134",
+     "page": 6,
+     "reference": "trilogy_evo_livret_final_134 p.6",
+     "type": "text",
+     "score": 1.03457
+    },
+    {
+     "document_id": "trilogy_evo_ventilator_114",
+     "page": 11,
+     "reference": "trilogy_evo_ventilator_114 p.11",
+     "type": "text",
+     "score": 0.99747
+    },
+    {
+     "document_id": "trilogy_evo_livret_final_134",
+     "page": 6,
+     "reference": "trilogy_evo_livret_final_134 p.6",
+     "type": "figure",
+     "score": 0.84934
+    },
+    {
+     "document_id": "notice_utilisation_trilogy_evo_130",
+     "page": 62,
+     "reference": "notice_utilisation_trilogy_evo_130 p.62",
+     "type": "text",
+     "score": 0.82584
+    },
+    {
+     "document_id": "trilogy_evo_quick_start_guide_for_caregivers_124",
+     "page": 5,
+     "reference": "trilogy_evo_quick_start_guide_for_caregivers_124 p.5",
+     "type": "figure",
+     "score": -8.46423
+    },
+    {
+     "document_id": "trilogy_evo_qsg_caregivers_123",
+     "page": 5,
+     "reference": "trilogy_evo_qsg_caregivers_123 p.5",
+     "type": "figure",
+     "score": -8.46423
+    },
+    {
+     "document_id": "trilogy_evo_clinical_manual_122",
+     "page": 73,
+     "reference": "trilogy_evo_clinical_manual_122 p.73",
+     "type": "text",
+     "score": -0.17477
+    },
+    {
+     "document_id": "02_fiche_symptomes_erreur_140_2_029",
+     "page": 1,
+     "reference": "02_fiche_symptomes_erreur_140_2_029 p.1",
+     "type": "text",
+     "score": -0.25709
+    }
+   ]
+  },
+  "Q09": {
+   "duree_ms": 11033,
+   "resultats": [
+    {
+     "document_id": "syn_proc_controle_batterie_ventilateur_v1",
+     "page": 1,
+     "reference": "syn_proc_controle_batterie_ventilateur_v1 p.1",
+     "type": "text",
+     "score": 9.62606
+    },
+    {
+     "document_id": "syn_proc_filtre_ventilation_v2",
+     "page": 1,
+     "reference": "syn_proc_filtre_ventilation_v2 p.1",
+     "type": "text",
+     "score": 4.75478
+    },
+    {
+     "document_id": "astral_100_150_user_guide_eur3_mul_041",
+     "page": 54,
+     "reference": "astral_100_150_user_guide_eur3_mul_041 p.54",
+     "type": "text",
+     "score": 2.10888
+    },
+    {
+     "document_id": "astral_100_150_user_guide_fre_fre_042",
+     "page": 53,
+     "reference": "astral_100_150_user_guide_fre_fre_042 p.53",
+     "type": "text",
+     "score": 1.94044
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 74,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.74",
+     "type": "text",
+     "score": 1.83586
+    },
+    {
+     "document_id": "278660_astral_100_150_user_guide_apac_multi_016",
+     "page": 157,
+     "reference": "278660_astral_100_150_user_guide_apac_multi_016 p.157",
+     "type": "text",
+     "score": 1.6752
+    },
+    {
+     "document_id": "3wgcgiefufguy2jk_039",
+     "page": 45,
+     "reference": "3wgcgiefufguy2jk_039 p.45",
+     "type": "text",
+     "score": 1.62525
+    },
+    {
+     "document_id": "278660_astral_100_150_user_guide_apac_multi_016",
+     "page": 247,
+     "reference": "278660_astral_100_150_user_guide_apac_multi_016 p.247",
+     "type": "text",
+     "score": 1.62339
+    },
+    {
+     "document_id": "vjkodzajbqwowcz3_049",
+     "page": 52,
+     "reference": "vjkodzajbqwowcz3_049 p.52",
+     "type": "text",
+     "score": 1.24395
+    },
+    {
+     "document_id": "6ac59b34cac7487499c3ad6d011d4b70_118",
+     "page": 74,
+     "reference": "6ac59b34cac7487499c3ad6d011d4b70_118 p.74",
+     "type": "figure",
+     "score": -9.89919
+    }
+   ]
+  },
+  "Q10": {
+   "duree_ms": 11352,
+   "resultats": [
+    {
+     "document_id": "ybrggdiwcavvbsey_204",
+     "page": 160,
+     "reference": "ybrggdiwcavvbsey_204 p.160",
+     "type": "text",
+     "score": 10.86817
+    },
+    {
+     "document_id": "rad_7_handleiding_french_0_203",
+     "page": 160,
+     "reference": "rad_7_handleiding_french_0_203 p.160",
+     "type": "text",
+     "score": 10.86817
+    },
+    {
+     "document_id": "lab_7247k_200",
+     "page": 144,
+     "reference": "lab_7247k_200 p.144",
+     "type": "text",
+     "score": 10.64041
+    },
+    {
+     "document_id": "lab_5475h_master_193",
+     "page": 145,
+     "reference": "lab_5475h_master_193 p.145",
+     "type": "text",
+     "score": 10.49348
+    },
+    {
+     "document_id": "lab_5475l_master_194",
+     "page": 145,
+     "reference": "lab_5475l_master_194 p.145",
+     "type": "text",
+     "score": 10.22641
+    },
+    {
+     "document_id": "masimo_rad7_service_maintenance_197",
+     "page": 3,
+     "reference": "masimo_rad7_service_maintenance_197 p.3",
+     "type": "text",
+     "score": 9.98991
+    },
+    {
+     "document_id": "ybrggdiwcavvbsey_204",
+     "page": 160,
+     "reference": "ybrggdiwcavvbsey_204 p.160",
+     "type": "text",
+     "score": 9.92466
+    },
+    {
+     "document_id": "rad_7_handleiding_french_0_203",
+     "page": 160,
+     "reference": "rad_7_handleiding_french_0_203 p.160",
+     "type": "text",
+     "score": 9.92466
+    },
+    {
+     "document_id": "lab_7247k_200",
+     "page": 122,
+     "reference": "lab_7247k_200 p.122",
+     "type": "table",
+     "score": 9.64398
+    },
+    {
+     "document_id": "lab_9563d_master_195",
+     "page": 1,
+     "reference": "lab_9563d_master_195 p.1",
+     "type": "page_scan",
+     "score": -1.07103
+    }
+   ]
+  },
+  "Q11": {
+   "duree_ms": 9234,
+   "resultats": [
+    {
+     "document_id": "hb_005773_m_sdms_instructionmanual_fr_web_222",
+     "page": 65,
+     "reference": "hb_005773_m_sdms_instructionmanual_fr_web_222 p.65",
+     "type": "text",
+     "score": 9.88468
+    },
+    {
+     "document_id": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223",
+     "page": 69,
+     "reference": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223 p.69",
+     "type": "text",
+     "score": 9.88468
+    },
+    {
+     "document_id": "hbq_11_v4_hb_005752_z_sdm_technical_manual_210",
+     "page": 159,
+     "reference": "hbq_11_v4_hb_005752_z_sdm_technical_manual_210 p.159",
+     "type": "text",
+     "score": 8.52317
+    },
+    {
+     "document_id": "hb_005771_p_sdms_instructionmanual_en_208",
+     "page": 65,
+     "reference": "hb_005771_p_sdms_instructionmanual_en_208 p.65",
+     "type": "text",
+     "score": 8.42884
+    },
+    {
+     "document_id": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223",
+     "page": 69,
+     "reference": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223 p.69",
+     "type": "text",
+     "score": 8.20178
+    },
+    {
+     "document_id": "hb_005771_p_sdms_instructionmanual_en_208",
+     "page": 65,
+     "reference": "hb_005771_p_sdms_instructionmanual_en_208 p.65",
+     "type": "text",
+     "score": 7.11087
+    },
+    {
+     "document_id": "hb_005752_t_sdm_technical_manual_207",
+     "page": 164,
+     "reference": "hb_005752_t_sdm_technical_manual_207 p.164",
+     "type": "text",
+     "score": 7.03438
+    },
+    {
+     "document_id": "hb_005773_k_sdms_instructionmanual_fr_221",
+     "page": 57,
+     "reference": "hb_005773_k_sdms_instructionmanual_fr_221 p.57",
+     "type": "text",
+     "score": 6.17677
+    },
+    {
+     "document_id": "hb_007601_maintenance_checklist_209",
+     "page": 1,
+     "reference": "hb_007601_maintenance_checklist_209 p.1",
+     "type": "text",
+     "score": 5.55325
+    },
+    {
+     "document_id": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223",
+     "page": 25,
+     "reference": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223 p.25",
+     "type": "figure",
+     "score": -1.31873
+    }
+   ]
+  },
+  "Q12": {
+   "duree_ms": 8635,
+   "resultats": [
+    {
+     "document_id": "hb_005752_t_sdm_technical_manual_207",
+     "page": 132,
+     "reference": "hb_005752_t_sdm_technical_manual_207 p.132",
+     "type": "text",
+     "score": 10.95177
+    },
+    {
+     "document_id": "hb_005773_m_sdms_instructionmanual_fr_web_222",
+     "page": 27,
+     "reference": "hb_005773_m_sdms_instructionmanual_fr_web_222 p.27",
+     "type": "text",
+     "score": 10.91518
+    },
+    {
+     "document_id": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223",
+     "page": 28,
+     "reference": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223 p.28",
+     "type": "text",
+     "score": 10.91391
+    },
+    {
+     "document_id": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223",
+     "page": 32,
+     "reference": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223 p.32",
+     "type": "text",
+     "score": 10.90579
+    },
+    {
+     "document_id": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223",
+     "page": 31,
+     "reference": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223 p.31",
+     "type": "text",
+     "score": 10.86476
+    },
+    {
+     "document_id": "hb_005773_m_sdms_instructionmanual_fr_web_222",
+     "page": 30,
+     "reference": "hb_005773_m_sdms_instructionmanual_fr_web_222 p.30",
+     "type": "text",
+     "score": 10.86476
+    },
+    {
+     "document_id": "hb_005773_m_sdms_instructionmanual_fr_web_222",
+     "page": 30,
+     "reference": "hb_005773_m_sdms_instructionmanual_fr_web_222 p.30",
+     "type": "text",
+     "score": 10.8575
+    },
+    {
+     "document_id": "hb_005773_k_sdms_instructionmanual_fr_221",
+     "page": 12,
+     "reference": "hb_005773_k_sdms_instructionmanual_fr_221 p.12",
+     "type": "text",
+     "score": 10.80208
+    },
+    {
+     "document_id": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223",
+     "page": 28,
+     "reference": "hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223 p.28",
+     "type": "text",
+     "score": 10.78678
+    },
+    {
+     "document_id": "guide_util_sentec_fw_8_01_vstats_4_0_219",
+     "page": 31,
+     "reference": "guide_util_sentec_fw_8_01_vstats_4_0_219 p.31",
+     "type": "figure",
+     "score": 9.02535
+    }
+   ]
+  },
+  "Q13": {
+   "duree_ms": 8153,
+   "resultats": [
+    {
+     "document_id": "masimo_rad7_service_maintenance_197",
+     "page": 2,
+     "reference": "masimo_rad7_service_maintenance_197 p.2",
+     "type": "text",
+     "score": 9.33405
+    },
+    {
+     "document_id": "rad_7_handleiding_french_0_203",
+     "page": 26,
+     "reference": "rad_7_handleiding_french_0_203 p.26",
+     "type": "text",
+     "score": 8.66843
+    },
+    {
+     "document_id": "ybrggdiwcavvbsey_204",
+     "page": 26,
+     "reference": "ybrggdiwcavvbsey_204 p.26",
+     "type": "text",
+     "score": 8.66843
+    },
+    {
+     "document_id": "lab_5475h_master_193",
+     "page": 123,
+     "reference": "lab_5475h_master_193 p.123",
+     "type": "table",
+     "score": 7.82984
+    },
+    {
+     "document_id": "lab_7247k_200",
+     "page": 127,
+     "reference": "lab_7247k_200 p.127",
+     "type": "table",
+     "score": 7.80854
+    },
+    {
+     "document_id": "lab_5475l_master_194",
+     "page": 126,
+     "reference": "lab_5475l_master_194 p.126",
+     "type": "table",
+     "score": 7.73952
+    },
+    {
+     "document_id": "lab_7247k_200",
+     "page": 143,
+     "reference": "lab_7247k_200 p.143",
+     "type": "text",
+     "score": 7.67176
+    },
+    {
+     "document_id": "lab_5475l_master_194",
+     "page": 126,
+     "reference": "lab_5475l_master_194 p.126",
+     "type": "text",
+     "score": 7.02656
+    },
+    {
+     "document_id": "rad_7_handleiding_french_0_203",
+     "page": 158,
+     "reference": "rad_7_handleiding_french_0_203 p.158",
+     "type": "text",
+     "score": 6.93299
+    },
+    {
+     "document_id": "lab_5475l_master_194",
+     "page": 101,
+     "reference": "lab_5475l_master_194 p.101",
+     "type": "figure",
+     "score": -3.46171
+    }
+   ]
+  },
+  "Q14": {
+   "duree_ms": 13650,
+   "resultats": [
+    {
+     "document_id": "tcfkaimwehn2kxhc_213",
+     "page": 46,
+     "reference": "tcfkaimwehn2kxhc_213 p.46",
+     "type": "figure",
+     "score": -9.5067
+    },
+    {
+     "document_id": "tcom_instruction_manual_es_216",
+     "page": 70,
+     "reference": "tcom_instruction_manual_es_216 p.70",
+     "type": "table",
+     "score": -5.29462
+    },
+    {
+     "document_id": "tcom_service_manual_eng_215",
+     "page": 34,
+     "reference": "tcom_service_manual_eng_215 p.34",
+     "type": "table",
+     "score": -5.77766
+    },
+    {
+     "document_id": "hb_005752_t_sdm_technical_manual_207",
+     "page": 138,
+     "reference": "hb_005752_t_sdm_technical_manual_207 p.138",
+     "type": "figure",
+     "score": -6.41242
+    },
+    {
+     "document_id": "tcom_instruction_manual_es_216",
+     "page": 98,
+     "reference": "tcom_instruction_manual_es_216 p.98",
+     "type": "figure",
+     "score": -6.73772
+    },
+    {
+     "document_id": "hbq_11_v4_hb_005752_z_sdm_technical_manual_210",
+     "page": 59,
+     "reference": "hbq_11_v4_hb_005752_z_sdm_technical_manual_210 p.59",
+     "type": "table",
+     "score": -6.89315
+    },
+    {
+     "document_id": "tcom_service_manual_eng_215",
+     "page": 38,
+     "reference": "tcom_service_manual_eng_215 p.38",
+     "type": "table",
+     "score": -7.07091
+    },
+    {
+     "document_id": "hbq_11_v4_hb_005752_z_sdm_technical_manual_210",
+     "page": 135,
+     "reference": "hbq_11_v4_hb_005752_z_sdm_technical_manual_210 p.135",
+     "type": "figure",
+     "score": -7.73452
+    },
+    {
+     "document_id": "hb_005752_t_sdm_technical_manual_207",
+     "page": 160,
+     "reference": "hb_005752_t_sdm_technical_manual_207 p.160",
+     "type": "table",
+     "score": -7.79999
+    },
+    {
+     "document_id": "tcom_instruction_manual_es_216",
+     "page": 70,
+     "reference": "tcom_instruction_manual_es_216 p.70",
+     "type": "text",
+     "score": -7.95229
+    }
+   ]
+  },
+  "Q15": {
+   "duree_ms": 16104,
+   "resultats": [
+    {
+     "document_id": "20260701_mes_ventilateur_astral_resmed_courrier_medecins_036",
+     "page": 1,
+     "reference": "20260701_mes_ventilateur_astral_resmed_courrier_medecins_036 p.1",
+     "type": "text",
+     "score": 2.40868
+    },
+    {
+     "document_id": "vk_20260623_023_fr_1_050",
+     "page": 1,
+     "reference": "vk_20260623_023_fr_1_050 p.1",
+     "type": "text",
+     "score": 2.39756
+    },
+    {
+     "document_id": "vjkodzajbqwowcz3_049",
+     "page": 73,
+     "reference": "vjkodzajbqwowcz3_049 p.73",
+     "type": "text",
+     "score": 2.00771
+    },
+    {
+     "document_id": "astral_100_150_user_guide_eur3_mul_041",
+     "page": 174,
+     "reference": "astral_100_150_user_guide_eur3_mul_041 p.174",
+     "type": "text",
+     "score": 1.38032
+    },
+    {
+     "document_id": "278565_astral_100_150_clinical_guide_amer_spa_025",
+     "page": 149,
+     "reference": "278565_astral_100_150_clinical_guide_amer_spa_025 p.149",
+     "type": "text",
+     "score": 1.11766
+    },
+    {
+     "document_id": "maintenance_023",
+     "page": 10,
+     "reference": "maintenance_023 p.10",
+     "type": "page_scan",
+     "score": 0.54334
+    },
+    {
+     "document_id": "astral_100_150_cleaning_maintenance_017",
+     "page": 8,
+     "reference": "astral_100_150_cleaning_maintenance_017 p.8",
+     "type": "text",
+     "score": 0.39464
+    },
+    {
+     "document_id": "20260701_mes_ventilateur_astral_resmed_courrier_medecins_036",
+     "page": 3,
+     "reference": "20260701_mes_ventilateur_astral_resmed_courrier_medecins_036 p.3",
+     "type": "text",
+     "score": 0.30928
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 1,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.1",
+     "type": "text",
+     "score": -2.78226
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 1,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.1",
+     "type": "page_scan",
+     "score": -2.78226
+    }
+   ]
+  },
+  "Q16": {
+   "duree_ms": 13457,
+   "resultats": [
+    {
+     "document_id": "images_085",
+     "page": 1,
+     "reference": "images_085 p.1",
+     "type": "image",
+     "score": -7.71256
+    },
+    {
+     "document_id": "278660_astral_100_150_user_guide_apac_multi_016",
+     "page": 10,
+     "reference": "278660_astral_100_150_user_guide_apac_multi_016 p.10",
+     "type": "table",
+     "score": -4.86996
+    },
+    {
+     "document_id": "luisa_ventilation_user_manual_en_68691_108",
+     "page": 9,
+     "reference": "luisa_ventilation_user_manual_en_68691_108 p.9",
+     "type": "text",
+     "score": -5.2571
+    },
+    {
+     "document_id": "luisa_manual_107",
+     "page": 9,
+     "reference": "luisa_manual_107 p.9",
+     "type": "text",
+     "score": -5.43191
+    },
+    {
+     "document_id": "278660_astral_100_150_user_guide_apac_multi_016",
+     "page": 3,
+     "reference": "278660_astral_100_150_user_guide_apac_multi_016 p.3",
+     "type": "text",
+     "score": -5.78154
+    },
+    {
+     "document_id": "278660_astral_100_150_user_guide_apac_multi_016",
+     "page": 12,
+     "reference": "278660_astral_100_150_user_guide_apac_multi_016 p.12",
+     "type": "text",
+     "score": -6.0623
+    },
+    {
+     "document_id": "luisa_ventilation_user_manual_en_68691_108",
+     "page": 9,
+     "reference": "luisa_ventilation_user_manual_en_68691_108 p.9",
+     "type": "table",
+     "score": -6.86488
+    },
+    {
+     "document_id": "luisa_manual_107",
+     "page": 9,
+     "reference": "luisa_manual_107 p.9",
+     "type": "table",
+     "score": -6.9344
+    },
+    {
+     "document_id": "luisa_ventilation_user_manual_fr_68692_111",
+     "page": 10,
+     "reference": "luisa_ventilation_user_manual_fr_68692_111 p.10",
+     "type": "text",
+     "score": -6.99509
+    },
+    {
+     "document_id": "3wgcgiefufguy2jk_039",
+     "page": 17,
+     "reference": "3wgcgiefufguy2jk_039 p.17",
+     "type": "figure",
+     "score": -7.05851
+    }
+   ]
+  },
+  "Q17": {
+   "duree_ms": 12417,
+   "resultats": [
+    {
+     "document_id": "278579_astral_100_150_clinical_guide_row_eng_015",
+     "page": 23,
+     "reference": "278579_astral_100_150_clinical_guide_row_eng_015 p.23",
+     "type": "text",
+     "score": -2.81678
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 47,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.47",
+     "type": "figure",
+     "score": -3.33905
+    },
+    {
+     "document_id": "astral_100_150_clinical_guide_row_fre_040",
+     "page": 47,
+     "reference": "astral_100_150_clinical_guide_row_fre_040 p.47",
+     "type": "figure",
+     "score": -3.33905
+    },
+    {
+     "document_id": "astral_100_150_cleaning_maintenance_017",
+     "page": 5,
+     "reference": "astral_100_150_cleaning_maintenance_017 p.5",
+     "type": "figure",
+     "score": -3.47602
+    },
+    {
+     "document_id": "278579_astral_100_150_clinical_guide_row_eng_015",
+     "page": 140,
+     "reference": "278579_astral_100_150_clinical_guide_row_eng_015 p.140",
+     "type": "figure",
+     "score": -3.47737
+    },
+    {
+     "document_id": "astral_quick_setup_guide_amer_fre_048",
+     "page": 4,
+     "reference": "astral_quick_setup_guide_amer_fre_048 p.4",
+     "type": "table",
+     "score": -3.65159
+    },
+    {
+     "document_id": "278565_astral_100_150_clinical_guide_amer_spa_025",
+     "page": 146,
+     "reference": "278565_astral_100_150_clinical_guide_amer_spa_025 p.146",
+     "type": "figure",
+     "score": -3.69303
+    },
+    {
+     "document_id": "astral_hd100_150_guide_rapide_044",
+     "page": 3,
+     "reference": "astral_hd100_150_guide_rapide_044 p.3",
+     "type": "table",
+     "score": -3.79754
+    },
+    {
+     "document_id": "astral_100_150_user_guide_eur3_mul_041",
+     "page": 353,
+     "reference": "astral_100_150_user_guide_eur3_mul_041 p.353",
+     "type": "text",
+     "score": -3.87207
+    },
+    {
+     "document_id": "278660_astral_100_150_user_guide_apac_multi_016",
+     "page": 28,
+     "reference": "278660_astral_100_150_user_guide_apac_multi_016 p.28",
+     "type": "figure",
+     "score": -3.90632
+    }
+   ]
+  },
+  "Q18": {
+   "duree_ms": 9943,
+   "resultats": [
+    {
+     "document_id": "150_en_video_version_sous_titree_051",
+     "page": null,
+     "reference": "150_en_video_version_sous_titree_051 00:05:31",
+     "type": "transcript",
+     "score": 0.53707
+    },
+    {
+     "document_id": "trilogy_evo_livret_final_134",
+     "page": 3,
+     "reference": "trilogy_evo_livret_final_134 p.3",
+     "type": "text",
+     "score": -0.36071
+    },
+    {
+     "document_id": "trilogy_evo_livret_final_134",
+     "page": 3,
+     "reference": "trilogy_evo_livret_final_134 p.3",
+     "type": "figure",
+     "score": -0.47459
+    },
+    {
+     "document_id": "astral_100_150_user_guide_eur3_mul_041",
+     "page": 315,
+     "reference": "astral_100_150_user_guide_eur3_mul_041 p.315",
+     "type": "text",
+     "score": -0.9576
+    },
+    {
+     "document_id": "278660_astral_100_150_user_guide_apac_multi_016",
+     "page": 19,
+     "reference": "278660_astral_100_150_user_guide_apac_multi_016 p.19",
+     "type": "text",
+     "score": -1.39037
+    },
+    {
+     "document_id": "astral_livret_final_047",
+     "page": 5,
+     "reference": "astral_livret_final_047 p.5",
+     "type": "text",
+     "score": -1.824
+    },
+    {
+     "document_id": "278660_astral_100_150_user_guide_apac_multi_016",
+     "page": 103,
+     "reference": "278660_astral_100_150_user_guide_apac_multi_016 p.103",
+     "type": "text",
+     "score": -1.84242
+    },
+    {
+     "document_id": "luisa_ventilation_user_manual_fr_68692_111",
+     "page": 11,
+     "reference": "luisa_ventilation_user_manual_fr_68692_111 p.11",
+     "type": "text",
+     "score": -1.92956
+    },
+    {
+     "document_id": "astral_livret_final_129",
+     "page": 5,
+     "reference": "astral_livret_final_129 p.5",
+     "type": "text",
+     "score": -2.00279
+    },
+    {
+     "document_id": "278579_astral_100_150_clinical_guide_row_eng_015",
+     "page": 28,
+     "reference": "278579_astral_100_150_clinical_guide_row_eng_015 p.28",
+     "type": "text",
+     "score": -2.14187
+    }
+   ]
+  },
+  "Q19": {
+   "duree_ms": 8883,
+   "resultats": [
+    {
+     "document_id": "masimo_radical_7_pulse_ox_190",
+     "page": null,
+     "reference": "masimo_radical_7_pulse_ox_190 00:00:49",
+     "type": "video_frame",
+     "score": -10.05566
+    },
+    {
+     "document_id": "guide_util_sentec_fw_8_01_vstats_4_0_219",
+     "page": 13,
+     "reference": "guide_util_sentec_fw_8_01_vstats_4_0_219 p.13",
+     "type": "figure",
+     "score": -0.71301
+    },
+    {
+     "document_id": "guide_util_sentec_fw_8_01_vstats_4_0_219",
+     "page": 13,
+     "reference": "guide_util_sentec_fw_8_01_vstats_4_0_219 p.13",
+     "type": "figure",
+     "score": -0.71301
+    },
+    {
+     "document_id": "guide_util_sentec_fw_8_01_vstats_4_0_219",
+     "page": 12,
+     "reference": "guide_util_sentec_fw_8_01_vstats_4_0_219 p.12",
+     "type": "figure",
+     "score": -1.24301
+    },
+    {
+     "document_id": "guide_util_sentec_fw_8_01_vstats_4_0_219",
+     "page": 12,
+     "reference": "guide_util_sentec_fw_8_01_vstats_4_0_219 p.12",
+     "type": "figure",
+     "score": -1.24301
+    },
+    {
+     "document_id": "guide_util_sentec_fw_8_01_vstats_4_0_219",
+     "page": 15,
+     "reference": "guide_util_sentec_fw_8_01_vstats_4_0_219 p.15",
+     "type": "figure",
+     "score": -1.49686
+    },
+    {
+     "document_id": "guide_dutilisation_sentec_218",
+     "page": 8,
+     "reference": "guide_dutilisation_sentec_218 p.8",
+     "type": "figure",
+     "score": -1.52466
+    },
+    {
+     "document_id": "hb_005773_m_sdms_instructionmanual_fr_web_222",
+     "page": 41,
+     "reference": "hb_005773_m_sdms_instructionmanual_fr_web_222 p.41",
+     "type": "text",
+     "score": -1.67041
+    },
+    {
+     "document_id": "guide_dutilisation_sentec_218",
+     "page": 10,
+     "reference": "guide_dutilisation_sentec_218 p.10",
+     "type": "text",
+     "score": -1.77692
+    },
+    {
+     "document_id": "guide_dutilisation_sentec_218",
+     "page": 7,
+     "reference": "guide_dutilisation_sentec_218 p.7",
+     "type": "text",
+     "score": -1.77885
+    }
+   ]
+  },
+  "Q20": {
+   "duree_ms": 12476,
+   "resultats": [
+    {
+     "document_id": "trilogyz_z506120706288_125",
+     "page": 104,
+     "reference": "trilogyz_z506120706288_125 p.104",
+     "type": "text",
+     "score": 1.87305
+    },
+    {
+     "document_id": "trilogy_evo_clinical_manual_122",
+     "page": 109,
+     "reference": "trilogy_evo_clinical_manual_122 p.109",
+     "type": "text",
+     "score": 1.80458
+    },
+    {
+     "document_id": "trilogyz_z506120706288_125",
+     "page": 256,
+     "reference": "trilogyz_z506120706288_125 p.256",
+     "type": "text",
+     "score": 1.5884
+    },
+    {
+     "document_id": "trilogy_evo_ventilator_114",
+     "page": 71,
+     "reference": "trilogy_evo_ventilator_114 p.71",
+     "type": "text",
+     "score": 1.57934
+    },
+    {
+     "document_id": "20230608_mes_trilogy_philips_128",
+     "page": 5,
+     "reference": "20230608_mes_trilogy_philips_128 p.5",
+     "type": "figure",
+     "score": 0.39469
+    },
+    {
+     "document_id": "trilogy_evo_clinical_manual_122",
+     "page": 49,
+     "reference": "trilogy_evo_clinical_manual_122 p.49",
+     "type": "figure",
+     "score": -8.98818
+    },
+    {
+     "document_id": "notice_utilisation_trilogy_evo_130",
+     "page": 104,
+     "reference": "notice_utilisation_trilogy_evo_130 p.104",
+     "type": "figure",
+     "score": -0.32852
+    },
+    {
+     "document_id": "notice_utilisation_trilogy_evo_130",
+     "page": 104,
+     "reference": "notice_utilisation_trilogy_evo_130 p.104",
+     "type": "text",
+     "score": -0.34661
+    },
+    {
+     "document_id": "20230608_mes_trilogy_philips_128",
+     "page": 5,
+     "reference": "20230608_mes_trilogy_philips_128 p.5",
+     "type": "figure",
+     "score": -0.51062
+    },
+    {
+     "document_id": "trilogy_evo_ventilator_114",
+     "page": 71,
+     "reference": "trilogy_evo_ventilator_114 p.71",
+     "type": "text",
+     "score": -1.49593
+    }
+   ]
+  }
+ }
+}

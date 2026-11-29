@@ -1,0 +1,4 @@
+outil,version,similarite_moyenne,lignes_retrouvees,duree_pages_s,chargement_s,memoire_max_mo,licence,description
+tesseract,0.3.13,87.8,0.76,12.2,0.6,154,Apache-2.0,"Tesseract 5 (LSTM), langues fra+eng, moteur retenu dans ingestion/ocr.py"
+easyocr,1.7.2,83.6,0.8,309.6,169.0,3703,Apache-2.0,"EasyOCR (CRAFT + CRNN, PyTorch CPU), langues fr+en"
+rapidocr,1.2.3,89.1,0.64,61.8,1.8,854,Apache-2.0,"RapidOCR (PP-OCR sur ONNX Runtime), modèles par défaut"

@@ -1,0 +1,117 @@
+{
+  "date": "2026-11-29T12:38:44+00:00",
+  "questions": 20,
+  "configurations": {
+    "texte": {
+      "n_questions_evaluees": 18,
+      "strict": {
+        "top5_trouves": 8,
+        "recall@5": 0.444,
+        "mrr@10": 0.409
+      },
+      "pool": {
+        "top5_trouves": 15,
+        "recall@5": 0.833,
+        "mrr@10": 0.759
+      },
+      "acces_respecte": "2/2",
+      "duree_moyenne_ms": 2402,
+      "par_type_pool": {
+        "ambigu": {
+          "n": 2,
+          "recall@5": 1.0,
+          "mrr@10": 0.667
+        },
+        "contradictoire": {
+          "n": 1,
+          "recall@5": 1.0,
+          "mrr@10": 1.0
+        },
+        "photo": {
+          "n": 5,
+          "recall@5": 0.4,
+          "mrr@10": 0.4
+        },
+        "texte": {
+          "n": 10,
+          "recall@5": 1.0,
+          "mrr@10": 0.933
+        }
+      }
+    },
+    "texte_images": {
+      "n_questions_evaluees": 18,
+      "strict": {
+        "top5_trouves": 8,
+        "recall@5": 0.444,
+        "mrr@10": 0.444
+      },
+      "pool": {
+        "top5_trouves": 17,
+        "recall@5": 0.944,
+        "mrr@10": 0.835
+      },
+      "acces_respecte": "2/2",
+      "duree_moyenne_ms": 2222,
+      "par_type_pool": {
+        "ambigu": {
+          "n": 2,
+          "recall@5": 1.0,
+          "mrr@10": 0.6
+        },
+        "contradictoire": {
+          "n": 1,
+          "recall@5": 1.0,
+          "mrr@10": 1.0
+        },
+        "photo": {
+          "n": 5,
+          "recall@5": 0.8,
+          "mrr@10": 0.567
+        },
+        "texte": {
+          "n": 10,
+          "recall@5": 1.0,
+          "mrr@10": 1.0
+        }
+      }
+    },
+    "avancee": {
+      "n_questions_evaluees": 18,
+      "strict": {
+        "top5_trouves": 8,
+        "recall@5": 0.444,
+        "mrr@10": 0.345
+      },
+      "pool": {
+        "top5_trouves": 16,
+        "recall@5": 0.889,
+        "mrr@10": 0.803
+      },
+      "acces_respecte": "2/2",
+      "duree_moyenne_ms": 10865,
+      "par_type_pool": {
+        "ambigu": {
+          "n": 2,
+          "recall@5": 1.0,
+          "mrr@10": 1.0
+        },
+        "contradictoire": {
+          "n": 1,
+          "recall@5": 1.0,
+          "mrr@10": 1.0
+        },
+        "photo": {
+          "n": 5,
+          "recall@5": 0.6,
+          "mrr@10": 0.29
+        },
+        "texte": {
+          "n": 10,
+          "recall@5": 1.0,
+          "mrr@10": 1.0
+        }
+      }
+    }
+  }
+}

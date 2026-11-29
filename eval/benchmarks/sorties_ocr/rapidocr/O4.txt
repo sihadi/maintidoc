@@ -1,0 +1,69 @@
+Proc
+Satu
+ndino
+Power
+Confidence
+Based
+Arbitrator
+Adaptive
+Fiter
+MEAS
+CONF
+CONF,
+CONF,
+CONF
+MEAS
+MEAS
+MEAS
+MEAS,
+CONF,
+Power
+Reference
+Signal
+Pulse Oximetry)
+Algorithm 4
+Proprietary
+Proprietary
+(Conventional
+Algorithm 5
+Adaptive
+Filter with
+DST?
+R/IR
+MASIMO SET PARALLEL ENGINES
+Reference
+Generator
+ Signal
+Trial Saturation
+overview
+MASIMO SET DST?
+SpO2
+95%
+Filtered &
+Normalized
+Digitized,
+R/IR
+RD
+difer from the SpO2, SpCO and SpMet measurements of the Pulse cO-Oximeter In the
+overview
+When comparing invasive and noninvasive measurements and interpreting values, cau-
+non-arterial blood also moves, causing conventional pulse oximeters to read low values,
+if the calculated measurement is not appropriately corrected for the effects of variables
+(sometimes referred to as noise). Masimo SET pulse oximetry utilizes parallel engines 
+that shift the relationship between the partial pressure of oxygen (PO2) and saturation,
+temperature and pH, different results are also expected if the oxygen saturation and/or
+concentration of methemoglobin in the blood gas sample are abnormal (less than 90%
+signal processing algorithm, Discrete Saturation Transform? (DST)@, reliably identifies
+for arterial oxygen saturation, and greater than 1% for methemoglobin concentration).
+pulse oximeters. Conventional pulse oximeters assume that arterial blood is the only
+such as: pH, temperature, the partial pressure of carbon dioxide (PCO2), 2,3-DPG,
+commonly compared to invasive measurements obtained from blood gas samples.
+Masimo Signal Extraction Technology's signal processing differs from conventional
+and adaptive digital filtering. Adaptive filters are powerful because they are able to
+× 100
+Fractional saturation
+over the period of time that the blood gas sample is taken.
+FUNCTIONAL VS. FRACTIONAL SATURATION
+MEASURED VS. CALCULATED SATURATION
+must be converted according to:
+Functional saturation =

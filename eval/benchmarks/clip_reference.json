@@ -1,0 +1,32 @@
+{
+  "description": "Vérité terrain du benchmark des encodeurs texte-image. T1 : question FR -> photos d'équipement (galerie des 101 photos du corpus, pertinence = même equipement_id). T2 : question FR -> figure précise (galerie de tous les éléments visuels indexés, pertinence = document_id + page). T3 : photo dégradée (eval/photos) -> figure précise (même galerie que T2).",
+  "t1_photos_equipement": [
+    {"question": "photo du ventilateur ResMed Astral 150", "equipement": "ASTRAL-100-150-01"},
+    {"question": "ventilateur portable gris avec un écran tactile et une poignée", "equipement": "ASTRAL-100-150-01"},
+    {"question": "ventilateur Philips Respironics Trilogy Evo", "equipement": "TRILOGY-EVO-01"},
+    {"question": "respirateur Trilogy posé sur une table avec son circuit patient", "equipement": "TRILOGY-EVO-01"},
+    {"question": "ventilateur Löwenstein LUISA", "equipement": "LUISA-01"},
+    {"question": "appareil de ventilation LUISA vu de face", "equipement": "LUISA-01"},
+    {"question": "oxymètre de pouls Masimo Radical-7", "equipement": "RADICAL7-01"},
+    {"question": "moniteur de saturation en oxygène avec un capteur au doigt", "equipement": "RADICAL7-01"},
+    {"question": "moniteur SenTec de capnographie transcutanée", "equipement": "SENTEC-SDM-01"},
+    {"question": "capteur transcutané fixé au lobe de l'oreille", "equipement": "SENTEC-SDM-01"}
+  ],
+  "t2_figures": [
+    {"question": "écran tactile de l'Astral avec les zones numérotées", "attendus": [["astral_100_150_user_guide_fre_fre_042", 11]]},
+    {"question": "retirer le couvercle et remplacer le capteur de débit expiratoire", "attendus": [["astral_100_150_cleaning_maintenance_017", 5]]},
+    {"question": "écran demandant de confirmer l'arrêt de la ventilation", "attendus": [["astral_045", 10]]},
+    {"question": "rincer le filtre en mousse à l'arrière du ventilateur Trilogy", "attendus": [["notice_utilisation_trilogy_evo_130", 104]]},
+    {"question": "changeur de membrane du capteur SenTec", "attendus": [["hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223", 32], ["hb_005773_m_sdms_instructionmanual_fr_web_222", 31]]},
+    {"question": "ventilateur Astral 150 relié à un masque et à un circuit", "attendus": [["astral_045", 6]]},
+    {"question": "retirer le capuchon du filtre à air de l'Astral", "attendus": [["astral_100_150_user_guide_fre_fre_042", 72]]},
+    {"question": "icônes de résultat de l'identification du circuit", "attendus": [["astral_100_150_user_guide_fre_fre_042", 37]]}
+  ],
+  "t3_photos": [
+    {"photo": "photos/q16.jpg", "attendus": [["astral_100_150_user_guide_fre_fre_042", 11]]},
+    {"photo": "photos/q17.jpg", "attendus": [["astral_100_150_cleaning_maintenance_017", 5]]},
+    {"photo": "photos/q18.jpg", "attendus": [["astral_045", 10]]},
+    {"photo": "photos/q19.jpg", "attendus": [["hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223", 32], ["hb_005773_m_sdms_instructionmanual_fr_web_222", 31]]},
+    {"photo": "photos/q20.jpg", "attendus": [["notice_utilisation_trilogy_evo_130", 104]]}
+  ]
+}

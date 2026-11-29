@@ -1,0 +1,4 @@
+modele,identifiant,t1_precision@5_equipement,t2_figures_top5,t3_photos_top5,figures_attendues_top5,rangs_t2,rangs_t3,n_galerie,encodage_galerie_s,chargement_s,memoire_max_mo,licence
+clip_b32_multilingue,sentence-transformers/clip-ViT-B-32 + clip-ViT-B-32-multilingual-v1,0.14,0/8,2/5,2/13,"[None, None, None, None, None, None, None, None]","[5, None, None, None, 1]",4248,788.6,34.1,1225,MIT (CLIP OpenAI) + Apache-2.0 (texte multilingue)
+siglip_multilingue,google/siglip-base-patch16-256-multilingual,0.82,0/8,2/5,2/13,"[9, None, None, 6, None, None, None, None]","[2, 3, None, None, 8]",4248,2766.3,44.3,1318,Apache-2.0
+clip_b32_anglais,sentence-transformers/clip-ViT-B-32 (texte anglais),0.22,0/8,2/5,2/13,"[None, None, None, None, None, None, None, None]","[5, None, None, None, 1]",4248,503.8,21.9,1202,MIT

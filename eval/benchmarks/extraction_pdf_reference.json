@@ -1,0 +1,69 @@
+{
+  "description": "Vérité terrain annotée manuellement (lecture visuelle des pages) pour le benchmark d'extraction PDF. phrases = texte qui doit être restitué ; listes = éléments qui doivent rester des items de liste (une ligne, puce ou numéro) ; tableaux = lignes dont les cellules doivent rester sur une même ligne de tableau ; figures = nombre de figures informatives attendues (null = non évalué).",
+  "pages": [
+    {
+      "id": "P1", "fichier": "documents/famille_1/synthetique/SYN_proc_filtre_ventilation_v2.pdf", "page": 1,
+      "cas": "liste numérotée + tableau clé/valeur (synthétique)",
+      "phrases": ["remplacé une fois par an en usage normal", "intervalle du manuel constructeur", "Aucune mention n'est faite ici de la v1.0"],
+      "listes": ["Prévenir le patient ou l'aidant", "Retirer le filtre usagé en premier", "Inspecter le logement du filtre", "Insérer le filtre neuf", "Enregistrer l'intervention dans le système de tickets"],
+      "tableaux": [["Version", "v2.0"], ["Équipement", "TRILOGY-EVO-01"], ["Société (fictive)", "HomeVent Services"]],
+      "figures": 0
+    },
+    {
+      "id": "P2", "fichier": "documents/famille_1/synthetique/SYN_fiche_alarmes_generiques_ventilation_v1.pdf", "page": 1,
+      "cas": "tableau à 4 colonnes avec cellules multilignes (synthétique)",
+      "phrases": ["Priorité absolue : la sécurité ventilatoire du patient", "sans reprendre de codes propres à un constructeur"],
+      "listes": [],
+      "tableaux": [["Circuit patient", "Déconnexion, fuite", "Raccords, valve expiratoire"], ["Pression / volume", "Pression haute ou basse", "Paramètres prescrits"], ["Panne dispositif", "Erreur interne", "Ne pas tenter de réparer"], ["Catégorie", "Signes typiques", "Premiers contrôles documentaires"]],
+      "figures": 0
+    },
+    {
+      "id": "P3", "fichier": "documents/famille_1/astral_100_150/EN/astral-100-150_troubleshooting-guide_glo_eng.pdf", "page": 1,
+      "cas": "tableau de codes d'erreur sans bordures, listes imbriquées dans les cellules (constructeur)",
+      "phrases": ["Learn Circuit Troubleshooting", "Air Inlet Filter is not detected", "The measured circuit resistance exceeds safe operating limits"],
+      "listes": ["Check that supplemental oxygen is not added during the Learn Circuit", "Ensure that the circuit is not moved until completion of the test", "Check the circuit and attached accessories for blockages", "circuit should be completely blocked during step 3"],
+      "tableaux": [["001", "Hardware fault detected"], ["122", "Hardware fault detected"], ["204", "Unable to learn the circuit"], ["Error code", "Action"]],
+      "figures": 0
+    },
+    {
+      "id": "P4", "fichier": "documents/famille_1/astral_100_150/EN/astral-100-150-cleaning-maintenance.pdf", "page": 5,
+      "cas": "procédure en 9 étapes illustrées par 9 photos (constructeur)",
+      "phrases": ["To remove and replace the expiratory flow sensor and antibacterial filter", "you must run a Learn Circuit to calibrate the new sensor", "ensure double circuit is selected on the Circuit sub-menu"],
+      "listes": ["Turn over the device and place on a soft surface", "Press and hold the eject button", "Lift out the adapter and discard", "Remove the blue membrane", "Insert a new antibacterial filter", "Place the cover over the enclosure"],
+      "tableaux": [],
+      "figures": 9
+    },
+    {
+      "id": "P5", "fichier": "documents/famille_1/astral_100_150/FR/astral-100-150_user-guide_fre_fre.pdf", "page": 11,
+      "cas": "tableau de légende numéroté + icônes + capture d'écran annotée (constructeur, FR)",
+      "phrases": ["L'écran tactile est la principale méthode d'interaction avec le dispositif Astral", "L'indicateur est vert fixe quand l'appareil est allumé"],
+      "listes": [],
+      "tableaux": [["3", "Indicateur de traitement on/off"], ["4", "Bouton de coupure/réinitialisation de l'alarme"], ["Rouge clignotant", "Alarme de priorité élevée"], ["1", "Bouton d'accès au mode Clinique"]],
+      "figures": 1
+    },
+    {
+      "id": "P6", "fichier": "documents/famille_2/Sentec/EN/HB-007601-_-Maintenance_Checklist.pdf", "page": 1,
+      "cas": "tableau complexe à cellules fusionnées (constructeur)",
+      "phrases": ["Do not use the device if any problems are noted", "routine checks and maintenance procedures"],
+      "listes": [],
+      "tableaux": [["Weekly", "Clean and disinfect the SDM"], ["Monthly", "SDM-CHECK", "SENSOR-CHECK"], ["Quarterly", "None", "Clean and disinfect the SenTec TC"], ["SDM", "SenTec TC Sensors"]],
+      "figures": 0
+    },
+    {
+      "id": "P7", "fichier": "documents/famille_2/Radical_7/EN/Masimo_Rad7_Service_Maintenance.pdf", "page": 3,
+      "cas": "deux listes numérotées avec retours à la ligne et valeurs techniques (constructeur)",
+      "phrases": ["1 amp, metric, fast-acting, 5x20mm, 250V", "If the fuses blow shortly after replacement, the instrument requires service"],
+      "listes": ["Turn off the Radical-7 Handheld off", "Take a new battery and place it in the compartment", "Disconnect instrument from AC power", "Using the screwdriver, gently remove the fuse holder", "Slide the fuse holder back into the power entry module"],
+      "tableaux": [],
+      "figures": 0
+    },
+    {
+      "id": "P8", "fichier": "documents/famille_1/astral_100_150/FR/astral.pdf", "page": 10,
+      "cas": "page scannée (image seule) : texte FR + 2 captures d'écran (format pdf_scanne)",
+      "phrases": ["Comment arrête-t-on l'appareil", "L'appareil vous demandera si vous désirez déverrouiller", "maintenez 3 secondes", "Appuyez sur la touche « Confirmer »"],
+      "listes": [],
+      "tableaux": [],
+      "figures": null
+    }
+  ]
+}

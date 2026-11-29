@@ -1,0 +1,60 @@
+question_id,document_id,page,justification
+Q01,20260701_mes_ventilateur_astral_resmed_courrier_medecins_036,2,Courrier ResMed : décrit « Erreur système 140 » et la conduite à tenir
+Q01,20260701_mes_ventilateur_astral_resmed_courrier_psad_038,1,Courrier ResMed (PSAD) : même description de l'erreur 140
+Q01,vk_20260623_023_fr_1_050,1,Avis ResMed : même description de l'erreur 140
+Q02,278579_astral_100_150_clinical_guide_row_eng_015,140,Guide clinique EN : même procédure capteur de débit expiratoire
+Q02,astral_100_150_clinical_guide_row_fre_040,149,Guide clinique FR : début de la section remplacement du capteur de débit expiratoire
+Q02,astral_100_150_clinical_guide_row_fre_040,150,Guide clinique FR : procédure complète
+Q03,278565_astral_100_150_clinical_guide_amer_spa_025,176,Guide clinique ES : code 204 et actions
+Q03,278579_astral_100_150_clinical_guide_row_eng_015,168,Guide clinique EN : code 204 et actions
+Q03,278660_astral_100_150_user_guide_apac_multi_016,74,Guide utilisateur EN : code 204 et actions
+Q03,astral_100_150_clinical_guide_row_fre_040,179,Guide clinique FR : code 204 et actions
+Q03,astral_100_150_user_guide_apac_eng_019,67,Guide utilisateur EN : code 204 et actions
+Q04,3wgcgiefufguy2jk_039,62,Manuel utilisateur FR : remplacement du filtre à air
+Q04,astral_100_150_clinical_guide_row_fre_040,149,Guide clinique FR : remplacement du filtre à air
+Q04,astral_100_150_user_guide_eur3_mul_041,73,Guide multilingue (partie FR) : retirer et remplacer le filtre à air
+Q04,vjkodzajbqwowcz3_049,71,Copie du guide utilisateur FR : retirer et remplacer le filtre à air
+Q04,vjkodzajbqwowcz3_049,72,Copie du guide utilisateur FR : remplacement du filtre à air
+Q05,trilogy_evo_clinical_manual_122,109,Manuel clinique EN : rinçage du filtre en mousse
+Q05,trilogy_evo_ventilator_114,71,Manuel aidant EN : rinçage du filtre en mousse
+Q05,trilogyz_z506120706288_125,104,Manuel clinique EN : rinçage du filtre en mousse
+Q05,trilogyz_z506120706288_125,256,Instructions EV300 : rinçage du filtre en mousse
+Q07,20230608_mes_trilogy_philips_128,5,FSN Philips : remplacement du filtre d'entrée d'air en mousse
+Q07,20230608_mes_trilogy_philips_128,6,FSN Philips : remplacement du filtre à particules
+Q07,3wgcgiefufguy2jk_039,62,Manuel Astral FR : remplacement du filtre à air
+Q07,astral_100_150_clinical_guide_row_fre_040,149,Guide clinique Astral FR : remplacement du filtre à air
+Q07,astral_100_150_user_guide_eur3_mul_041,73,Guide Astral (FR) : remplacer le filtre à air
+Q07,astral_100_150_user_guide_eur3_mul_041,273,Guide Astral (IT) : remplacer le filtre à air
+Q07,luisa_ventilation_user_manual_fr_68692_111,24,Manuel LUISA FR : remplacement du filtre
+Q08,trilogy_evo_livret_final_134,6,Livret Trilogy FR : « En cas d'alarme du ventilateur » (conduite à tenir)
+Q08,trilogy_evo_ventilator_114,36,Manuel aidant EN : Responding to an Alarm
+Q10,lab_5475h_master_193,145,Manuel Radical-7 EN : Replacing the Fuses
+Q10,lab_5475l_master_194,145,Manuel Radical-7 EN : To replace the fuse(s)
+Q10,lab_7247k_200,144,Manuel Radical-7 FR : Remplacement des fusibles
+Q10,lab_7247k_200,145,Manuel Radical-7 FR : suite de la procédure fusibles
+Q10,rad_7_handleiding_french_0_203,160,Manuel Radical-7 FR : Remplacement des fusibles
+Q10,ybrggdiwcavvbsey_204,160,Manuel Radical-7 FR : Remplacement des fusibles
+Q11,hb_005771_p_sdms_instructionmanual_en_208,65,Mode d'emploi SDMS EN : contrôles mensuels
+Q11,hb_005773_k_sdms_instructionmanual_fr_221,57,Mode d'emploi SDMS FR : inspections mensuelles
+Q11,hb_005773_m_sdms_instructionmanual_fr_web_222,65,Mode d'emploi SDMS FR : inspections mensuelles
+Q11,hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223,69,Mode d'emploi SDMS FR : inspections mensuelles
+Q12,hb_005752_t_sdm_technical_manual_207,132,Manuel technique EN : How to change the membrane
+Q12,hb_005773_k_sdms_instructionmanual_fr_221,21,Mode d'emploi FR : section changement de membrane
+Q12,hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223,31,Mode d'emploi FR : section changement de membrane
+Q13,lab_5475h_master_193,123,Spécifications EN : Charge Time 6 hours
+Q13,lab_7247k_200,127,Spécifications FR : Temps de charge 6 heures
+Q13,rad_7_handleiding_french_0_203,158,Manuel FR : chargement environ 4 h (portable) / 6 h (station)
+Q13,ybrggdiwcavvbsey_204,158,Manuel FR : chargement environ 4 h (portable) / 6 h (station)
+Q16,vjkodzajbqwowcz3_049,10,Copie du guide utilisateur FR : même écran tactile numéroté
+Q17,278579_astral_100_150_clinical_guide_row_eng_015,140,Guide clinique EN : même procédure illustrée (membrane bleue)
+Q18,278579_astral_100_150_clinical_guide_row_eng_015,28,Guide clinique EN : To stop ventilation
+Q18,278660_astral_100_150_user_guide_apac_multi_016,19,Guide utilisateur EN : Starting and stopping ventilation
+Q18,astral_livret_final_129,5,Livret Astral FR : éteindre le ventilateur
+Q19,guide_util_sentec_fw_8_01_vstats_4_0_219,31,Guide SenTec FR : utilisation du kit de remembranage
+Q19,tcom_instruction_manual_en_214,58,Manuel tCOM+ EN : changement de membrane
+Q20,20230608_mes_trilogy_philips_128,5,FSN Philips : emplacement du filtre en mousse (panneau arrière)
+Q20,notice_utilisation_trilogy_evo_130,106,Notice FR : fréquence de rinçage du filtre
+Q20,trilogy_evo_clinical_manual_122,109,Manuel clinique EN : rinçage du filtre en mousse
+Q20,trilogy_evo_ventilator_114,71,Manuel aidant EN : rinçage du filtre en mousse
+Q20,trilogyz_z506120706288_125,104,Manuel clinique EN : rinçage du filtre en mousse
+Q20,trilogyz_z506120706288_125,256,Instructions EV300 : rinçage du filtre en mousse

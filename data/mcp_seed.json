@@ -1,0 +1,30 @@
+{
+  "_note": "Données FICTIVES du service de maintenance de démonstration. ASTRAL et CAPNOSTAT5 reprennent les exports synthétiques du corpus (syn_historique_interventions_*) ; les autres équipements sont des exemples fictifs ajoutés pour la démonstration. Aucune donnée personnelle.",
+  "equipment": [
+    {"equipment_id": "ASTRAL-100-150-01", "label": "ResMed Astral 150 (n° série fictif AS150-0007)", "site": "Parc domicile – secteur A (fictif)"},
+    {"equipment_id": "TRILOGY-EVO-01", "label": "Philips Trilogy Evo (n° série fictif TE-0112)", "site": "Parc domicile – secteur B (fictif)"},
+    {"equipment_id": "LUISA-01", "label": "Löwenstein LUISA (n° série fictif LU-0031)", "site": "Parc domicile – secteur A (fictif)"},
+    {"equipment_id": "RADICAL7-01", "label": "Masimo Radical-7 (n° série fictif R7-0420)", "site": "Parc domicile – secteur B (fictif)"},
+    {"equipment_id": "SENTEC-SDM-01", "label": "SenTec SDM (n° série fictif SDM-0077)", "site": "Parc domicile – secteur A (fictif)"},
+    {"equipment_id": "CAPNOSTAT5-01", "label": "Capteur CapnoStat 5 (n° série fictif CS5-0003)", "site": "Parc domicile – secteur B (fictif)"}
+  ],
+  "tickets": [
+    {"ticket_id": "T-1001", "equipment_id": "ASTRAL-100-150-01", "date": "2023-02-14", "type": "Préventive", "title": "RAS", "description": "Contrôle visuel, nettoyage externe", "status": "Clôturé"},
+    {"ticket_id": "T-1014", "equipment_id": "ASTRAL-100-150-01", "date": "2023-08-22", "type": "Préventive", "title": "Filtre d'entrée encrassé", "description": "Filtre remplacé", "status": "Clôturé"},
+    {"ticket_id": "T-1032", "equipment_id": "ASTRAL-100-150-01", "date": "2024-01-09", "type": "Corrective", "title": "Alarme alimentation intermittente", "description": "Câble secteur remplacé", "status": "Clôturé"},
+    {"ticket_id": "T-1047", "equipment_id": "ASTRAL-100-150-01", "date": "2024-03-18", "type": "Préventive", "title": "Batterie externe : autonomie réduite", "description": "Surveillance, nouveau contrôle dans 3 mois", "status": "Clôturé"},
+    {"ticket_id": "T-1068", "equipment_id": "ASTRAL-100-150-01", "date": "2024-06-25", "type": "Corrective", "title": "Batterie externe : autonomie insuffisante au test", "description": "Remplacement batterie externe proposé", "status": "Ouvert"},
+    {"ticket_id": "T-1075", "equipment_id": "ASTRAL-100-150-01", "date": "2024-09-02", "type": "Préventive", "title": "Circuit patient : raccord usé", "description": "Circuit remplacé", "status": "Clôturé"},
+    {"ticket_id": "T-1090", "equipment_id": "ASTRAL-100-150-01", "date": "2024-11-12", "type": "Corrective", "title": "Alarme fuite récurrente liée à la valve", "description": "Valve remplacée, test de circuit refait", "status": "Clôturé"},
+    {"ticket_id": "T-2001", "equipment_id": "CAPNOSTAT5-01", "date": "2023-05-03", "type": "Préventive", "title": "RAS", "description": "Contrôle visuel", "status": "Clôturé"},
+    {"ticket_id": "T-2012", "equipment_id": "CAPNOSTAT5-01", "date": "2023-11-20", "type": "Corrective", "title": "Erreur capteur intermittente", "description": "Câble remplacé", "status": "Clôturé"},
+    {"ticket_id": "T-2027", "equipment_id": "CAPNOSTAT5-01", "date": "2024-04-11", "type": "Corrective", "title": "Courbe de CO2 bruitée", "description": "Ligne d'échantillonnage remplacée", "status": "Clôturé"},
+    {"ticket_id": "T-2033", "equipment_id": "CAPNOSTAT5-01", "date": "2024-07-30", "type": "Préventive", "title": "Capteur : usure du connecteur", "description": "Remplacement du capteur proposé", "status": "Ouvert"},
+    {"ticket_id": "T-3004", "equipment_id": "TRILOGY-EVO-01", "date": "2024-02-06", "type": "Préventive", "title": "Contrôle annuel", "description": "Filtre d'entrée d'air remplacé, test de circuit conforme", "status": "Clôturé"},
+    {"ticket_id": "T-3019", "equipment_id": "TRILOGY-EVO-01", "date": "2024-10-17", "type": "Corrective", "title": "Alarme circuit déconnecté intermittente", "description": "Raccord expiratoire resserré, à surveiller", "status": "Ouvert"},
+    {"ticket_id": "T-4002", "equipment_id": "RADICAL7-01", "date": "2024-03-21", "type": "Corrective", "title": "Message capteur à remplacer récurrent", "description": "Câble patient remplacé", "status": "Clôturé"},
+    {"ticket_id": "T-4015", "equipment_id": "RADICAL7-01", "date": "2024-09-09", "type": "Préventive", "title": "Batterie : autonomie réduite", "description": "Remplacement batterie planifié", "status": "Ouvert"},
+    {"ticket_id": "T-5008", "equipment_id": "SENTEC-SDM-01", "date": "2024-05-14", "type": "Préventive", "title": "Changement de membrane capteur", "description": "Membrane et électrolyte remplacés, calibration OK", "status": "Clôturé"},
+    {"ticket_id": "T-6001", "equipment_id": "LUISA-01", "date": "2024-06-02", "type": "Préventive", "title": "Contrôle semestriel", "description": "RAS", "status": "Clôturé"}
+  ]
+}

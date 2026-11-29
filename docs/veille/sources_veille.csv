@@ -1,0 +1,13 @@
+source_id,titre,auteur_ou_organisation,type,date_publication,url,themes,consulte_le,verifie_par
+S1,Filtering,Qdrant,documentation,non visible (consultée 2026-11),https://qdrant.tech/documentation/concepts/filtering/,metadonnees_acces,2026-11-28,LASRI
+S2,Hybrid and Multi-Stage Queries,Qdrant,documentation,non visible (consultée 2026-11),https://qdrant.tech/documentation/concepts/hybrid-queries/,recherche_hybride,2026-11-28,LASRI
+S3,"M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation","J. Chen, S. Xiao, P. Zhang, K. Luo, D. Lian, Z. Liu",article_scientifique,2024-02,https://arxiv.org/abs/2402.03216,recherche_hybride ; multimodal,2026-11-28,LASRI
+S4,Sigmoid Loss for Language Image Pre-Training,"X. Zhai, B. Mustafa, A. Kolesnikov, L. Beyer",article_scientifique,2023-03,https://arxiv.org/abs/2303.15343,multimodal,2026-11-28,LASRI
+S5,ColPali: Efficient Document Retrieval with Vision Language Models,"M. Faysse, H. Sibille, T. Wu, B. Omrani, G. Viaud, C. Hudelot, P. Colombo",article_scientifique,2024-06,https://arxiv.org/abs/2407.01449,multimodal,2026-11-28,LASRI
+S6,Introducing Contextual Retrieval,Anthropic (D. Ford),rapport_technique,2024-09,https://www.anthropic.com/news/contextual-retrieval,decoupage ; recherche_hybride,2026-11-28,LASRI
+S7,Financial Report Chunking for Effective Retrieval Augmented Generation,"A. Jimeno Yepes, Y. You, J. Milczek, S. Laverde, R. Li",article_scientifique,2024-02,https://arxiv.org/abs/2402.05131,decoupage,2026-11-28,OUALI
+S8,List of available metrics - Ragas,Ragas,documentation,2025-12,https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/,evaluation,2026-11-28,OUALI
+S9,Page (Page.find_tables),PyMuPDF / Artifex,documentation,non visible (consultée 2026-11),https://pymupdf.readthedocs.io/en/latest/page.html,decoupage,2026-11-28,OUALI
+S10,2025 Top 10 Risk & Mitigations for LLMs and Gen AI Apps,OWASP GenAI Security Project,rapport_technique,2025,https://genai.owasp.org/llm-top-10/,metadonnees_acces,2026-11-28,OUALI
+S11,sentence-transformers/clip-ViT-B-32-multilingual-v1 (model card),sentence-transformers (Hugging Face),documentation,non visible (consultée 2026-11),https://huggingface.co/sentence-transformers/clip-ViT-B-32-multilingual-v1,multimodal,2026-11-28,OUALI
+S12,LlamaParse – Getting Started,LlamaIndex,documentation,non visible (consultée 2026-11),https://developers.llamaindex.ai/python/cloud/llamaparse/getting_started,decoupage,2026-11-28,OUALI

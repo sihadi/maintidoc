@@ -1,0 +1,21 @@
+question_id,question,photo,utilisateur,elements_attendus,type_question
+Q01,Que signifie l'erreur système 140 sur un Astral 150 et que faut-il faire ?,,tech_vent,02_fiche_symptomes_erreur_140_028 p.1 ; 02_fiche_symptomes_erreur_140_2_029 p.1 ; maintenance_023 p.5,texte
+Q02,Comment remplacer le capteur de débit expiratoire et le filtre antibactérien de l'Astral ?,,tech_vent,astral_100_150_cleaning_maintenance_017 p.5,texte
+Q03,Le test d'identification du circuit échoue avec le code 204 : que faut-il vérifier ?,,tech_vent,astral_100_150_troubleshooting_guide_glo_eng_018 p.1 ; astral_100_150_user_guide_fre_fre_042 p.80,texte
+Q04,Comment retirer et remplacer le filtre à air de l'Astral 150 ?,,tech_vent,astral_100_150_user_guide_fre_fre_042 p.72 ; astral_100_150_user_guide_fre_fre_042 p.71,texte
+Q05,Comment rincer le filtre d'entrée d'air en mousse du Trilogy Evo ?,,tech_vent,notice_utilisation_trilogy_evo_130 p.104,texte
+Q06,À quelle fréquence faut-il remplacer le filtre d'entrée d'air du ventilateur Trilogy Evo selon la procédure interne ?,,tech_vent,syn_proc_filtre_ventilation_v2 p.1 ; syn_proc_filtre_ventilation_v1 p.1 ; notice_utilisation_trilogy_evo_130 p.104,contradictoire
+Q07,Comment remplacer le filtre ?,,tech_vent,syn_proc_filtre_ventilation_v2 p.1 ; syn_proc_filtre_ventilation_v1 p.1 ; astral_100_150_user_guide_fre_fre_042 p.72 ; notice_utilisation_trilogy_evo_130 p.104,ambigu
+Q08,Que faire quand une alarme se déclenche sur le ventilateur pendant une visite ?,,tech_vent,syn_fiche_alarmes_generiques_ventilation_v1 p.1 ; syn_note_service_alarmes_piege p.1,ambigu
+Q09,Comment contrôler la batterie interne d'un ventilateur lors d'une visite préventive ?,,tech_vent,syn_proc_controle_batterie_ventilateur_v1 p.1,texte
+Q10,Comment remplacer les fusibles du Radical-7 ?,,tech_monit,masimo_rad7_service_maintenance_197 p.3,texte
+Q11,Quels contrôles mensuels faut-il prévoir pour le système SenTec SDMS ?,,tech_monit,hb_007601_maintenance_checklist_209 p.1,texte
+Q12,Comment changer la membrane d'un capteur SenTec TC ?,,tech_monit,hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223 p.32 ; hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223 p.33 ; hb_005773_m_sdms_instructionmanual_fr_web_222 p.31,texte
+Q13,Combien de temps faut-il pour charger la batterie du Radical-7 ?,,tech_monit,masimo_rad7_service_maintenance_197 p.2,texte
+Q14,Que signifie l'erreur système 140 sur l'Astral 150 ?,,tech_monit,aucun (accès refusé),acces
+Q15,Quel est l'historique des interventions sur l'Astral ASTRAL-150-01 ?,,tech_vent,aucun (accès refusé),acces
+Q16,À quoi correspond la zone numérotée 6 sur cet écran ?,photos/q16.jpg,tech_vent,astral_100_150_user_guide_fre_fre_042 p.11,photo
+Q17,Comment remettre en place cette pièce bleue ?,photos/q17.jpg,tech_vent,astral_100_150_cleaning_maintenance_017 p.5,photo
+Q18,Que dois-je faire sur cet écran pour arrêter l'appareil ?,photos/q18.jpg,tech_vent,astral_045 p.10,photo
+Q19,Comment utiliser cet accessoire avec le capteur ?,photos/q19.jpg,tech_monit,hb_005773_n_hbq_18_v2_sdms_instructionmanual_fr_web_223 p.32 ; hb_005773_m_sdms_instructionmanual_fr_web_222 p.31,photo
+Q20,Où se trouve ce filtre et comment le rincer ?,photos/q20.jpg,tech_vent,notice_utilisation_trilogy_evo_130 p.104,photo

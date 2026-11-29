@@ -1,0 +1,17 @@
+11/3/26, 1:44 PM
+Correction des ventilateurs ResMed Astral 100/150 : appareils concerné Sistemma CPAP
+Selon ResMed, un composant interne appelé supercondensateur
+ensemble des ventilateurs concernes. Cette fuite peut endommager
+charge, et déclencher involontairement I'état de sécurité integrée du
+ventilateur.[1][2]
+Si la défaillance survient pendant I'administration du traitement, la
+ventilation s'arréte et une alarme sonore de priorité élevée retentit au
+volume maximal. L'écran peut afficher des alarmes de traitement et
+peut faire apparaitre < System Fault 140 >. Dans cet état, le
+ventilateur ne peut plus assurer le traitement.[1]
+Si la défaillance survient lorsque le ventilateur est en veille, une
+-1 -- éclenche, mais Il'interface utilisateur
+Aller au contenu principal
+:. Si le traitement est ensuite lance
+https://www.sistemmacpap.com/fr-au/blogs/nouvelles/resmed-astral-100-150-ventilator-correction-affected-devices-and-why-it-is-not-a-cpap-reca...
+5/13

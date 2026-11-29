@@ -1,0 +1,21 @@
+flowchart TD
+  U[Technicien : question + photo] --> UI[Streamlit]
+  UI -->|jeton signé| API[FastAPI : authentification, quotas]
+  API --> A1[check_access<br/>groupes, demande hors rôle, injection]
+  A1 -->|refus| FIN
+  A1 --> A2[analyze_request<br/>VLM visual_analysis_v1]
+  A2 -->|photo illisible| CLAR[clarification]
+  A2 --> A3[retrieve<br/>BGE-M3 + équipement + lexical + CLIP<br/>RRF → reranker<br/>filtre de groupes dans Qdrant]
+  A3 -->|aucune source| ABS[abstention]
+  A3 --> A4[consult_history<br/>MCP get_equipment_history / get_open_tickets]
+  A4 --> A5[generate<br/>VLM answer_v1, sortie JSON Pydantic]
+  A5 --> A6[verify<br/>références réelles, chiffres, evidence_check_v1,<br/>contradictions, documents suspects]
+  A6 -->|réponse / clarification / abstention| FIN[Réponse sourcée]
+  A6 -->|ticket demandé| A7[draft_ticket<br/>VLM ticket_draft_v1]
+  A7 --> A8{{human_approval<br/>interrupt LangGraph}}
+  A8 -->|modification| A8
+  A8 -->|refus| FIN
+  A8 -->|approbation liée au contenu| A9[create_ticket<br/>MCP + jeton + idempotence]
+  A9 --> FIN
+  CLAR --> FIN
+  ABS --> FIN

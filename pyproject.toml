@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "maintidoc"
+version = "0.2.0"
+description = "MAINTiDOC – assistant documentaire multimodal et agentique pour la maintenance d'équipements respiratoires"
+readme = "README.md"
+requires-python = ">=3.11,<3.15"
+dependencies = [
+  # API / UI
+  "fastapi>=0.115,<1",
+  "uvicorn[standard]>=0.34,<1",
+  "python-multipart>=0.0.20,<1",
+  "streamlit>=1.57,<2",
+  "requests>=2.32,<3",
+  "httpx>=0.28,<1",
+  # Configuration / schémas
+  "pydantic>=2.9,<3",
+  "pydantic-settings>=2.7,<3",
+  "pyyaml>=6,<7",
+  # Extraction
+  "pymupdf>=1.25,<2",
+  "pytesseract>=0.3.13,<1",
+  "pillow>=11,<13",
+  "opencv-python-headless>=4.10,<5",
+  "faster-whisper>=1.1,<2",
+  # Modèles
+  "torch>=2.6,<3",
+  "transformers>=4.49,<5",
+  "accelerate>=1.4,<2",
+  "sentence-transformers>=3.4,<6",
+  # Recherche / orchestration / MCP
+  "qdrant-client>=1.13,<2",
+  "langchain-core>=0.3,<1",
+  "langgraph>=0.2,<1",
+  "mcp>=2.3,<3",
+  # Stockage / suivi
+  "sqlalchemy>=2.0,<3",
+  "psycopg[binary]>=3.2,<4",
+  "minio>=7.2,<8",
+  "mlflow>=2.20,<4",
+  "psutil>=6",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.8"]
+vllm = ["vllm>=0.7,<1"]
+finetune = ["datasets>=3", "accelerate>=1.4"]
+
+[project.scripts]
+maintidoc = "maintidoc.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 110
+src = ["src"]

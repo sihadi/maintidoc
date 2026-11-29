@@ -1,0 +1,73 @@
+# MAINTiDOC – environnement de démonstration (secrets fournis par .env, jamais commités).
+# Le VLM tourne hors conteneur : Ollama sur l'hôte (host.docker.internal) ou vLLM sur Colab/Kaggle.
+x-app: &app
+  build: .
+  env_file: .env
+  environment:
+    MAINTIDOC_QDRANT_URL: http://qdrant:6333
+    MAINTIDOC_DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-maintidoc}:${POSTGRES_PASSWORD:?définir POSTGRES_PASSWORD}@postgres:5432/maintidoc
+    MAINTIDOC_ASSET_BACKEND: minio
+    MAINTIDOC_MINIO_ENDPOINT: minio:9000
+    MAINTIDOC_MINIO_ACCESS_KEY: ${MINIO_ROOT_USER:-maintidoc}
+    MAINTIDOC_MINIO_SECRET_KEY: ${MINIO_ROOT_PASSWORD:?définir MINIO_ROOT_PASSWORD}
+    MAINTIDOC_MLFLOW_TRACKING_URI: http://mlflow:5000
+    MAINTIDOC_MCP_SERVER_URL: http://mcp:8765/mcp
+    MAINTIDOC_OLLAMA_BASE_URL: ${MAINTIDOC_OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+  extra_hosts: ["host.docker.internal:host-gateway"]
+  volumes:
+    - ./corpus:/app/corpus:ro
+    - app_data:/app/data
+    - hf_cache:/models/hf
+
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.13.4
+    ports: ["6333:6333"]
+    volumes: [qdrant_data:/qdrant/storage]
+  postgres:
+    image: postgres:17.2
+    environment:
+      POSTGRES_DB: maintidoc
+      POSTGRES_USER: ${POSTGRES_USER:-maintidoc}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?définir POSTGRES_PASSWORD}
+    volumes: [postgres_data:/var/lib/postgresql/data]
+    healthcheck: {test: ["CMD-SHELL", "pg_isready -U maintidoc"], interval: 5s, retries: 10}
+  minio:
+    image: minio/minio:RELEASE.2025-04-22T22-12-26Z
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:-maintidoc}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:?définir MINIO_ROOT_PASSWORD}
+    ports: ["9001:9001"]
+    volumes: [minio_data:/data]
+  mlflow:
+    image: ghcr.io/mlflow/mlflow:v2.20.2
+    command: mlflow server --host 0.0.0.0 --port 5000 --backend-store-uri sqlite:////mlflow/mlflow.db --default-artifact-root /mlflow/artifacts
+    ports: ["5000:5000"]
+    volumes: [mlflow_data:/mlflow]
+  mcp:
+    <<: *app
+    command: python -m maintidoc.mcp_server  # secrets partagés via env_file (.env)
+  api:
+    <<: *app
+    depends_on:
+      postgres: {condition: service_healthy}
+      qdrant: {condition: service_started}
+      minio: {condition: service_started}
+      mcp: {condition: service_started}
+    ports: ["8000:8000"]
+  ui:
+    <<: *app
+    command: streamlit run src/maintidoc/ui/streamlit_app.py --server.address 0.0.0.0 --server.port 8501
+    environment:
+      MAINTIDOC_API_URL: http://api:8000
+    depends_on: [api]
+    ports: ["8501:8501"]
+
+volumes:
+  qdrant_data:
+  postgres_data:
+  minio_data:
+  mlflow_data:
+  app_data:
+  hf_cache:

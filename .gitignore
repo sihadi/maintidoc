@@ -27,3 +27,18 @@ Thumbs.db
 *.tar.gz
 dist/
 build/
+
+# Données générées (index, assets, bases, modèles affinés, journaux) – reproductibles
+data/*
+!data/mcp_seed.json
+eval/results/
+.pytest_cache/
+*.egg-info/
+.streamlit/secrets.toml
+extraction_test/
+
+# Livrable 2
+# Vidéos YouTube (356 Mo) : gardées en local (droits + quota Git LFS) ; l'ingestion fonctionne sans elles.
+corpus/videos/
+# HTML intermédiaires de l'export PDF
+docs/rapport/pdf/*.html

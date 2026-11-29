@@ -1,0 +1,43 @@
+11/3/26,1:48 PM
+610567_Guide_Astral 150_non invasif_web.pdf
+Fonctionnement
+Commentarrete-t-onl'appareil?
+Commencezpartoucherl'ecran.L'appareilvousdemanderasivousdesirezdeverrouiller
+I'écran tactile.
+Validezenappuyantsurlatouche《Deverrouiller》.
+Appuyezsurlatouche《Arretventil》etmaintenez3secondes.
+PIICIRCUITDEFUITE
+19 jan 2021
+14/26
+29%
+24.9
+CmHO
+PLCIRCUIT DE FUITE
+60.
+(S)T
+50-
+40
+30-
+20
+10
+Arretventil
+Appuyezsurlatouche《Confirmer》.
+PICIRCUIT DEFUITE
+19Jan2021
+ST
+14:27
+29%
+25.0
+CmH.0
+50-
+401
+Fermer Toxygene.
+30
+Arreterlaventilation?
+20-
+10
+Confirmer
+Annuler
+10
+https:/bibliotheque.iucpq.qc.ca/in/documentViewer.xhtml?id=591e9c2b-4502-4676-a4a2-8ca8c8412ad2&locale=fr&file=/in/rest/annotationSvC/...
+10/20
